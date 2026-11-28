@@ -1,7 +1,14 @@
 {
-  "selected_games": 18,
+  "selected_games": 24,
   "scored_games": 18,
-  "pending": [],
+  "pending": [
+    "2026_12_ATL_MIN",
+    "2026_12_BAL_HOU",
+    "2026_12_NO_CIN",
+    "2026_12_NYG_IND",
+    "2026_12_NYJ_MIA",
+    "2026_12_TEN_JAX"
+  ],
   "excluded": [],
   "metrics": {
     "v2": {
@@ -41,7 +48,7 @@
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 15,
+    "eligible_games": 20,
     "scored_games": 15,
     "metrics": {
       "v2": {

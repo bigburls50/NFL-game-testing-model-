@@ -1,13 +1,7 @@
 {
   "selected_games": 28,
-  "scored_games": 18,
+  "scored_games": 24,
   "pending": [
-    "2026_12_ATL_MIN",
-    "2026_12_BAL_HOU",
-    "2026_12_NO_CIN",
-    "2026_12_NYG_IND",
-    "2026_12_NYJ_MIA",
-    "2026_12_TEN_JAX",
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
     "2026_12_WAS_ARI",
@@ -16,56 +10,56 @@
   "excluded": [],
   "metrics": {
     "v2": {
-      "n": 18,
-      "accuracy": 0.6111111111111112,
-      "brier": 0.2118273779989271,
-      "log_loss": 0.6042047294079639
+      "n": 24,
+      "accuracy": 0.6666666666666666,
+      "brier": 0.18902891371362682,
+      "log_loss": 0.5539399473362562
     },
     "injury": {
-      "n": 18,
-      "accuracy": 0.6111111111111112,
-      "brier": 0.20895251874805865,
-      "log_loss": 0.597517662138393
+      "n": 24,
+      "accuracy": 0.6666666666666666,
+      "brier": 0.18618850040034676,
+      "log_loss": 0.5477520830490434
     }
   },
   "player_impact_comparison": {
-    "scored_games": 14,
+    "scored_games": 18,
     "metrics": {
       "v2": {
-        "n": 14,
-        "accuracy": 0.7142857142857143,
-        "brier": 0.17766422796384693,
-        "log_loss": 0.5322671295621632
+        "n": 18,
+        "accuracy": 0.7777777777777778,
+        "brier": 0.15904883935911684,
+        "log_loss": 0.4939120865934234
       },
       "injury": {
-        "n": 14,
-        "accuracy": 0.7142857142857143,
-        "brier": 0.17644776447544666,
-        "log_loss": 0.5293056193297627
+        "n": 18,
+        "accuracy": 0.7777777777777778,
+        "brier": 0.15705150507518312,
+        "log_loss": 0.4894947506673933
       },
       "weighted": {
-        "n": 14,
-        "accuracy": 0.7142857142857143,
-        "brier": 0.17651120600939899,
-        "log_loss": 0.5287770923090142
+        "n": 18,
+        "accuracy": 0.7777777777777778,
+        "brier": 0.15701586943001547,
+        "log_loss": 0.4888183049476758
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 21,
-    "scored_games": 15,
+    "scored_games": 20,
     "metrics": {
       "v2": {
-        "n": 15,
-        "accuracy": 0.5333333333333333,
-        "brier": 0.24627544685984148,
-        "log_loss": 0.6823917166151456
+        "n": 20,
+        "accuracy": 0.6,
+        "brier": 0.21263011897150502,
+        "log_loss": 0.6066424254759971
       },
       "replacement": {
-        "n": 15,
-        "accuracy": 0.5333333333333333,
-        "brier": 0.2491251940189865,
-        "log_loss": 0.6892258894165287
+        "n": 20,
+        "accuracy": 0.6,
+        "brier": 0.21312478084116115,
+        "log_loss": 0.6078392463602322
       }
     },
     "changed_game_metrics": {
@@ -264,6 +258,66 @@
       "away_team": "DEN",
       "home_score": 27,
       "away_score": 5
+    },
+    {
+      "game_id": "2026_12_ATL_MIN",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "MIN",
+      "away_team": "ATL",
+      "home_score": 28,
+      "away_score": 14
+    },
+    {
+      "game_id": "2026_12_BAL_HOU",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "HOU",
+      "away_team": "BAL",
+      "home_score": 26,
+      "away_score": 23
+    },
+    {
+      "game_id": "2026_12_NO_CIN",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "CIN",
+      "away_team": "NO",
+      "home_score": 19,
+      "away_score": 9
+    },
+    {
+      "game_id": "2026_12_NYG_IND",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "IND",
+      "away_team": "NYG",
+      "home_score": 30,
+      "away_score": 34
+    },
+    {
+      "game_id": "2026_12_NYJ_MIA",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "MIA",
+      "away_team": "NYJ",
+      "home_score": 12,
+      "away_score": 23
+    },
+    {
+      "game_id": "2026_12_TEN_JAX",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "JAX",
+      "away_team": "TEN",
+      "home_score": 37,
+      "away_score": 20
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

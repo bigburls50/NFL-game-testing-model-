@@ -1,12 +1,12 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-11-30T04:42:03.207Z",
+  "generated_at_utc": "2026-11-30T08:03:58.809Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
-    "digest": "sha256:10a923bf4fd1bf99e344a84056137deb92afdc31d585b6a06d3277111b26f06d",
+    "digest": "sha256:81525368024efb914ae1ec5d05305f51c4b5ef6f8d7fb794572e859c36ec9e77",
     "training_games": 2486,
-    "history_games": 2929,
-    "training_cutoff_date": "2026-11-29",
+    "history_games": 2939,
+    "training_cutoff_date": "2026-11-30",
     "training_last_season": 2025,
     "feature_names": [
       "home_venue",
@@ -76,7 +76,7 @@
     },
     "depth_chart": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "digest": "sha256:519a7e4b073cca058d3724a78890d2d873a9745ae486a7384733a4a443a48099",
+      "digest": "sha256:b98ef79b65b03584b432ffb558b960b7539d7f61c869967f880bed2142baca78",
       "columns": [
         "dt",
         "team",
@@ -115,15 +115,15 @@
       "status": "provisional",
       "home_win_probability": 0.6345444503455736,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:10a923bf4fd1bf99e344a84056137deb92afdc31d585b6a06d3277111b26f06d",
-      "generated_at_utc": "2026-11-30T04:42:03.207Z",
+      "model_digest": "sha256:81525368024efb914ae1ec5d05305f51c4b5ef6f8d7fb794572e859c36ec9e77",
+      "generated_at_utc": "2026-11-30T08:03:58.809Z",
       "team_evidence": {
         "TB": {
           "projected_qb_id": "00-0034855",
           "projected_qb_name": "Baker Mayfield",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-11-30T04:42:03.207Z",
-          "injury_updated_at_utc": "2026-11-29T07:01:04.000Z",
+          "injury_checked_at_utc": "2026-11-30T08:03:58.809Z",
+          "injury_updated_at_utc": "2026-11-30T07:01:15.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 12
         },
@@ -131,8 +131,8 @@
           "projected_qb_id": "00-0039150",
           "projected_qb_name": "Bryce Young",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-11-30T04:42:03.207Z",
-          "injury_updated_at_utc": "2026-11-29T07:01:04.000Z",
+          "injury_checked_at_utc": "2026-11-30T08:03:58.809Z",
+          "injury_updated_at_utc": "2026-11-30T07:01:15.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 12
         }

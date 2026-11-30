@@ -1,8 +1,7 @@
 {
   "selected_games": 29,
-  "scored_games": 24,
+  "scored_games": 25,
   "pending": [
-    "2026_12_LV_CLE",
     "2026_12_CAR_TB"
   ],
   "excluded": [
@@ -12,56 +11,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 24,
-      "accuracy": 0.6666666666666666,
-      "brier": 0.18902891371362682,
-      "log_loss": 0.5539399473362562
+      "n": 25,
+      "accuracy": 0.64,
+      "brier": 0.1986776342872696,
+      "log_loss": 0.574459000468023
     },
     "injury": {
-      "n": 24,
-      "accuracy": 0.6666666666666666,
-      "brier": 0.18618850040034676,
-      "log_loss": 0.5477520830490434
+      "n": 25,
+      "accuracy": 0.64,
+      "brier": 0.19667356917262702,
+      "log_loss": 0.5701356250800198
     }
   },
   "player_impact_comparison": {
-    "scored_games": 18,
+    "scored_games": 19,
     "metrics": {
       "v2": {
-        "n": 18,
-        "accuracy": 0.7777777777777778,
-        "brier": 0.15904883935911684,
-        "log_loss": 0.4939120865934234
+        "n": 19,
+        "accuracy": 0.7368421052631579,
+        "brier": 0.17332242297467365,
+        "log_loss": 0.5240702018058974
       },
       "injury": {
-        "n": 18,
-        "accuracy": 0.7777777777777778,
-        "brier": 0.15705150507518312,
-        "log_loss": 0.4894947506673933
+        "n": 19,
+        "accuracy": 0.7368421052631579,
+        "brier": 0.17238117426634994,
+        "log_loss": 0.522012955044028
       },
       "weighted": {
-        "n": 18,
-        "accuracy": 0.7777777777777778,
-        "brier": 0.15701586943001547,
-        "log_loss": 0.4888183049476758
+        "n": 19,
+        "accuracy": 0.7368421052631579,
+        "brier": 0.17130886976513704,
+        "log_loss": 0.5190506483248287
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 22,
-    "scored_games": 20,
+    "scored_games": 21,
     "metrics": {
       "v2": {
-        "n": 20,
-        "accuracy": 0.6,
-        "brier": 0.21263011897150502,
-        "log_loss": 0.6066424254759971
+        "n": 21,
+        "accuracy": 0.5714285714285714,
+        "brier": 0.2229928241659427,
+        "log_loss": 0.6285602278643033
       },
       "replacement": {
-        "n": 20,
-        "accuracy": 0.6,
-        "brier": 0.21312478084116115,
-        "log_loss": 0.6078392463602322
+        "n": 21,
+        "accuracy": 0.5714285714285714,
+        "brier": 0.22364755391729063,
+        "log_loss": 0.6301077024240284
       }
     },
     "changed_game_metrics": {
@@ -350,6 +349,16 @@
       "away_team": "WAS",
       "home_score": 17,
       "away_score": 27
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "CLE",
+      "away_team": "LV",
+      "home_score": 13,
+      "away_score": 16
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

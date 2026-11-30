@@ -1,13 +1,15 @@
 {
-  "selected_games": 28,
+  "selected_games": 29,
   "scored_games": 24,
   "pending": [
+    "2026_12_LV_CLE",
+    "2026_12_CAR_TB"
+  ],
+  "excluded": [
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
-    "2026_12_WAS_ARI",
-    "2026_12_LV_CLE"
+    "2026_12_WAS_ARI"
   ],
-  "excluded": [],
   "metrics": {
     "v2": {
       "n": 24,
@@ -46,7 +48,7 @@
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 21,
+    "eligible_games": 22,
     "scored_games": 20,
     "metrics": {
       "v2": {
@@ -318,6 +320,36 @@
       "away_team": "TEN",
       "home_score": 37,
       "away_score": 20
+    },
+    {
+      "game_id": "2026_12_NE_LAC",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "LAC",
+      "away_team": "NE",
+      "home_score": 10,
+      "away_score": 35
+    },
+    {
+      "game_id": "2026_12_SEA_SF",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "SF",
+      "away_team": "SEA",
+      "home_score": 20,
+      "away_score": 17
+    },
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "gameday": "2026-11-29",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "ARI",
+      "away_team": "WAS",
+      "home_score": 17,
+      "away_score": 27
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

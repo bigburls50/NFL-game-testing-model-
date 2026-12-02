@@ -2,7 +2,7 @@
   "version": "phase10-pregame-price-proxy-v1",
   "summary": {
     "v2": {
-      "tickets": 6,
+      "tickets": 7,
       "benchmarked": 5,
       "positive_same_book": 0,
       "mean_same_book_price_edge": -0.05123860503834712,
@@ -161,6 +161,18 @@
             "fair_price_edge": -0.13670929830625667,
             "checkpoint_sha256": "07a454ffc2a10a6f4e0854c42c8825b4ccaf2ba387144f68232ab17615220b6d"
           }
+        }
+      ],
+      "market_anchor": []
+    },
+    "2026_13": {
+      "v2": [
+        {
+          "game_id": "2026_13_KC_LA",
+          "team": "Los Angeles Rams",
+          "book_key": "betrivers_ca_on",
+          "kickoff_utc": "2026-12-04T01:15:00.000Z",
+          "benchmark": null
         }
       ],
       "market_anchor": []

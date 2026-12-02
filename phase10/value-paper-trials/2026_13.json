@@ -1,0 +1,196 @@
+{
+  "version": "phase10-market-anchor-research-v1",
+  "slate": "2026_13",
+  "locked_at_utc": "2026-12-02T08:56:10.734Z",
+  "model_metadata": {
+    "version": "phase10-causal-logistic-v2",
+    "digest": "sha256:26e7df8f11c023611f2316cad7325760a83833d49077a4e8b9304c33b1b51643",
+    "training_games": 2486,
+    "history_games": 2940,
+    "training_cutoff_date": "2026-12-02",
+    "training_last_season": 2025,
+    "feature_names": [
+      "home_venue",
+      "elo_difference",
+      "point_rating_difference",
+      "recent_margin_difference",
+      "opponent_adjusted_margin_difference",
+      "rest_difference"
+    ],
+    "coefficients": [
+      0.11465424762062619,
+      0.07932824252082027,
+      0.4242325105263421,
+      0.7683665169025024,
+      0.3761182848307047,
+      0.1936598408701242,
+      0.12896068003058733
+    ],
+    "validation": {
+      "holdout_seasons": [
+        2025,
+        2026
+      ],
+      "holdout": {
+        "incumbent": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        },
+        "learned": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "market_on_available_subset": {
+          "n": 433,
+          "accuracy": 0.6651270207852193,
+          "brier": 0.21137946963554122,
+          "log_loss": 0.6098341641856275
+        },
+        "learned_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "incumbent_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        }
+      },
+      "promotion_gate": {
+        "passed": true,
+        "requirements": "Lower Brier and log loss in both splits, no more than 1pp accuracy loss in either split."
+      },
+      "history_last_date": "2026-11-16"
+    }
+  },
+  "market_retrieved_at": "2026-12-02T08:56:10.708Z",
+  "market_source": "The Odds API",
+  "policy": {
+    "min_ev": 0.03,
+    "max_singles": 3,
+    "virtual_weekly_bankroll": 1000
+  },
+  "blend_model_weight": 0,
+  "model_games": 1,
+  "eligible_games": 1,
+  "games": [
+    {
+      "game_id": "2026_13_KC_LA",
+      "home_team": "Los Angeles Rams",
+      "away_team": "Kansas City Chiefs",
+      "kickoff_utc": "2026-12-04T01:15:00.000Z",
+      "home_win_probability": 0.5750181576209589,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:26e7df8f11c023611f2316cad7325760a83833d49077a4e8b9304c33b1b51643",
+      "quotes": [
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 115,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 2.15,
+            "updated": "2026-12-02T08:55:48Z"
+          },
+          "away": {
+            "price": -141,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.7092198581560285,
+            "updated": "2026-12-02T08:55:48Z"
+          },
+          "no_vig_home_probability": 0.44289258476523025
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 112,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 2.12,
+            "updated": "2026-12-02T08:55:32Z"
+          },
+          "away": {
+            "price": -133,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.7518796992481203,
+            "updated": "2026-12-02T08:55:32Z"
+          },
+          "no_vig_home_probability": 0.4524623271710424
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 110,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 2.1,
+            "updated": "2026-12-02T08:55:31Z"
+          },
+          "away": {
+            "price": -135,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.7407407407407407,
+            "updated": "2026-12-02T08:55:31Z"
+          },
+          "no_vig_home_probability": 0.4532304725168756
+        }
+      ]
+    }
+  ],
+  "strategies": {
+    "v2": {
+      "tickets": [
+        {
+          "kind": "single",
+          "book": "BetRivers Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_13_KC_LA",
+              "team": "Los Angeles Rams",
+              "home_team": "Los Angeles Rams",
+              "away_team": "Kansas City Chiefs",
+              "kickoff_utc": "2026-12-04T01:15:00.000Z",
+              "probability": 0.5750181576209589,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:26e7df8f11c023611f2316cad7325760a83833d49077a4e8b9304c33b1b51643",
+              "prediction_created_utc": "2026-12-02T08:56:01.268Z",
+              "book": "BetRivers Ontario",
+              "book_key": "betrivers_ca_on",
+              "decimal": 2.15,
+              "price": 115,
+              "quote_updated": "2026-12-02T08:55:48Z",
+              "reference_books": [
+                "betano_ca_on",
+                "betmgm_ca_on"
+              ],
+              "reference_home_probability": 0.452846399843959,
+              "edge": 0.2362890388850616,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-02T08:56:10.734Z"
+        }
+      ],
+      "eligible_selections": 1
+    },
+    "market_anchor": {
+      "tickets": [],
+      "eligible_selections": 0
+    }
+  },
+  "real_money_stake": 0,
+  "warning": "Paper trial only; indicative Ontario quotes, no execution. Market anchor uses other books as reference, not true known probability. No wagers. Weekly stakes fixed to virtual $1,000.",
+  "sha256": "59e83824e217898e0eb12d600eb11aa7ca995f42c272cdaa0676fd38843b1ced"
+}

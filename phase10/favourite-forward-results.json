@@ -176,13 +176,24 @@
       "v2": 0.43875321627753894,
       "market": 0.3596670727145889,
       "outcome": "home"
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "home_team": "Los Angeles Rams",
+      "away_team": "Kansas City Chiefs",
+      "kickoff_utc": "2026-12-04T01:15:00.000Z",
+      "trial_sha256": "59e83824e217898e0eb12d600eb11aa7ca995f42c272cdaa0676fd38843b1ced",
+      "locked_at_utc": "2026-12-02T08:56:10.734Z",
+      "v2": 0.5750181576209589,
+      "market": 0.4495284614843828,
+      "outcome": "pending"
     }
   ],
   "summary": {
-    "locked": 16,
+    "locked": 17,
     "scored": 16,
     "ties": 0,
-    "pending": 0,
+    "pending": 1,
     "metrics": {
       "market": {
         "n": 16,
@@ -200,7 +211,7 @@
     "bands": [
       {
         "label": "50–60%",
-        "locked": 5,
+        "locked": 6,
         "scored": 5,
         "favourite_win_rate": 0.8,
         "market_favourite_probability": 0.5757860461091098,

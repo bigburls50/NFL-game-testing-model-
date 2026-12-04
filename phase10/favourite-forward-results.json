@@ -186,36 +186,36 @@
       "locked_at_utc": "2026-12-02T08:56:10.734Z",
       "v2": 0.5750181576209589,
       "market": 0.4495284614843828,
-      "outcome": "pending"
+      "outcome": "away"
     }
   ],
   "summary": {
     "locked": 17,
-    "scored": 16,
+    "scored": 17,
     "ties": 0,
-    "pending": 1,
+    "pending": 0,
     "metrics": {
       "market": {
-        "n": 16,
-        "accuracy": 0.6875,
-        "brier": 0.20672225872306862,
-        "log_loss": 0.5885042434312836
+        "n": 17,
+        "accuracy": 0.7058823529411765,
+        "brier": 0.2064489398384479,
+        "log_loss": 0.5890028188358156
       },
       "v2": {
-        "n": 16,
-        "accuracy": 0.625,
-        "brier": 0.20638455969064257,
-        "log_loss": 0.5919688286741785
+        "n": 17,
+        "accuracy": 0.5882352941176471,
+        "brier": 0.21369404921435783,
+        "log_loss": 0.6074829466806639
       }
     },
     "bands": [
       {
         "label": "50–60%",
         "locked": 6,
-        "scored": 5,
-        "favourite_win_rate": 0.8,
-        "market_favourite_probability": 0.5757860461091098,
-        "v2_favourite_probability": 0.5564546211176664
+        "scored": 6,
+        "favourite_win_rate": 0.8333333333333334,
+        "market_favourite_probability": 0.5715669615101944,
+        "v2_favourite_probability": 0.5345424913278956
       },
       {
         "label": "60–75%",

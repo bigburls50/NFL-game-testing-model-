@@ -1,9 +1,7 @@
 {
   "selected_games": 30,
-  "scored_games": 26,
-  "pending": [
-    "2026_13_KC_LA"
-  ],
+  "scored_games": 27,
+  "pending": [],
   "excluded": [
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
@@ -11,56 +9,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 26,
-      "accuracy": 0.6153846153846154,
-      "brier": 0.20652259679408103,
-      "log_loss": 0.5910802166946605
+      "n": 27,
+      "accuracy": 0.5925925925925926,
+      "brier": 0.211119755490367,
+      "log_loss": 0.6008812766239111
     },
     "injury": {
-      "n": 26,
-      "accuracy": 0.6153846153846154,
-      "brier": 0.20445404714795185,
-      "log_loss": 0.5866184053178326
+      "n": 27,
+      "accuracy": 0.5925925925925926,
+      "brier": 0.21005239128016764,
+      "log_loss": 0.5984902160872382
     }
   },
   "player_impact_comparison": {
-    "scored_games": 20,
+    "scored_games": 21,
     "metrics": {
       "v2": {
-        "n": 20,
-        "accuracy": 0.7,
-        "brier": 0.18478863479915827,
-        "log_loss": 0.5481972228336323
+        "n": 21,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.19173421797985557,
+        "log_loss": 0.5628406329265274
       },
       "injury": {
-        "n": 20,
-        "accuracy": 0.7,
-        "brier": 0.18371041537958605,
-        "log_loss": 0.5458467028549843
+        "n": 21,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.19189607839569045,
+        "log_loss": 0.5630519691995938
       },
       "weighted": {
-        "n": 20,
-        "accuracy": 0.7,
-        "brier": 0.18323402280977352,
-        "log_loss": 0.5442036765478881
+        "n": 21,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.1910433027613619,
+        "log_loss": 0.5606605528447206
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 23,
-    "scored_games": 22,
+    "scored_games": 23,
     "metrics": {
       "v2": {
-        "n": 22,
-        "accuracy": 0.5454545454545454,
-        "brier": 0.23115890758859833,
-        "log_loss": 0.6457443367050439
+        "n": 23,
+        "accuracy": 0.5217391304347826,
+        "brier": 0.23548442819752022,
+        "log_loss": 0.6548732279258868
       },
       "replacement": {
-        "n": 22,
-        "accuracy": 0.5454545454545454,
-        "brier": 0.23152880864709255,
-        "log_loss": 0.6466729070790538
+        "n": 23,
+        "accuracy": 0.5217391304347826,
+        "brier": 0.23561190319091144,
+        "log_loss": 0.6552989448781031
       }
     },
     "changed_game_metrics": {
@@ -369,6 +367,16 @@
       "away_team": "CAR",
       "home_score": 20,
       "away_score": 38
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "gameday": "2026-12-03",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "LA",
+      "away_team": "KC",
+      "home_score": 10,
+      "away_score": 17
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

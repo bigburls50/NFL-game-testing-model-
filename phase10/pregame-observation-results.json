@@ -1,5 +1,5 @@
 {
-  "selected_games": 37,
+  "selected_games": 41,
   "scored_games": 27,
   "pending": [
     "2026_13_CIN_CLE",
@@ -8,7 +8,11 @@
     "2026_13_JAX_CHI",
     "2026_13_LAC_TB",
     "2026_13_SF_NYG",
-    "2026_13_WAS_TEN"
+    "2026_13_WAS_TEN",
+    "2026_13_MIA_DEN",
+    "2026_13_PHI_ARI",
+    "2026_13_BUF_NE",
+    "2026_13_CAR_MIN"
   ],
   "excluded": [
     "2026_12_NE_LAC",
@@ -53,7 +57,7 @@
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 29,
+    "eligible_games": 32,
     "scored_games": 23,
     "metrics": {
       "v2": {

@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-07T08:03:56.811Z",
+  "generated_at_utc": "2026-12-07T10:41:29.826Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
     "digest": "sha256:36985ad64fbe54ed2b2ff31099ffb1e537856a57cbe271f5d60a9cadfc143d6a",
@@ -116,13 +116,13 @@
       "home_win_probability": 0.6850789826916315,
       "model_version": "phase10-causal-logistic-v2",
       "model_digest": "sha256:36985ad64fbe54ed2b2ff31099ffb1e537856a57cbe271f5d60a9cadfc143d6a",
-      "generated_at_utc": "2026-12-07T08:03:56.811Z",
+      "generated_at_utc": "2026-12-07T10:41:29.826Z",
       "team_evidence": {
         "SEA": {
           "projected_qb_id": "00-0034869",
           "projected_qb_name": "Sam Darnold",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-07T08:03:56.811Z",
+          "injury_checked_at_utc": "2026-12-07T10:41:29.826Z",
           "injury_updated_at_utc": "2026-12-07T07:01:02.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 16
@@ -131,7 +131,7 @@
           "projected_qb_id": "00-0033077",
           "projected_qb_name": "Dak Prescott",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-07T08:03:56.811Z",
+          "injury_checked_at_utc": "2026-12-07T10:41:29.826Z",
           "injury_updated_at_utc": "2026-12-07T07:01:02.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 12

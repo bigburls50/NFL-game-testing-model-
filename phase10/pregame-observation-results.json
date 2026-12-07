@@ -1,8 +1,7 @@
 {
   "selected_games": 43,
-  "scored_games": 36,
+  "scored_games": 37,
   "pending": [
-    "2026_13_HOU_PIT",
     "2026_13_DAL_SEA"
   ],
   "excluded": [
@@ -14,56 +13,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 36,
-      "accuracy": 0.5833333333333334,
-      "brier": 0.21665204262389717,
-      "log_loss": 0.6143040773161409
+      "n": 37,
+      "accuracy": 0.5945945945945946,
+      "brier": 0.21675343795198365,
+      "log_loss": 0.6148332093270653
     },
     "injury": {
-      "n": 36,
-      "accuracy": 0.5833333333333334,
-      "brier": 0.21801754008089813,
-      "log_loss": 0.6179675825170746
+      "n": 37,
+      "accuracy": 0.5945945945945946,
+      "brier": 0.21760919933653283,
+      "log_loss": 0.617445838436354
     }
   },
   "player_impact_comparison": {
-    "scored_games": 29,
+    "scored_games": 30,
     "metrics": {
       "v2": {
-        "n": 29,
-        "accuracy": 0.6206896551724138,
-        "brier": 0.20816016318365904,
-        "log_loss": 0.5984993801439104
+        "n": 30,
+        "accuracy": 0.6333333333333333,
+        "brier": 0.20856828006964032,
+        "log_loss": 0.5996787995297914
       },
       "injury": {
-        "n": 29,
-        "accuracy": 0.6206896551724138,
-        "brier": 0.2115051098908659,
-        "log_loss": 0.6067498380203172
+        "n": 30,
+        "accuracy": 0.6333333333333333,
+        "brier": 0.21121857064581645,
+        "log_loss": 0.6064802784706539
       },
       "weighted": {
-        "n": 29,
-        "accuracy": 0.6551724137931034,
-        "brier": 0.20988822622950687,
-        "log_loss": 0.6026586088111905
+        "n": 30,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.20982972186229176,
+        "log_loss": 0.6028767646437052
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 34,
-    "scored_games": 32,
+    "scored_games": 33,
     "metrics": {
       "v2": {
-        "n": 32,
-        "accuracy": 0.53125,
-        "brier": 0.23485568702385484,
-        "log_loss": 0.6547886424009646
+        "n": 33,
+        "accuracy": 0.5454545454545454,
+        "brier": 0.23441774710686217,
+        "log_loss": 0.654155106622764
       },
       "replacement": {
-        "n": 32,
-        "accuracy": 0.53125,
-        "brier": 0.23583393690246854,
-        "log_loss": 0.6569818298709352
+        "n": 33,
+        "accuracy": 0.5454545454545454,
+        "brier": 0.23539970135362323,
+        "log_loss": 0.6563487705586395
       }
     },
     "changed_game_metrics": {
@@ -492,6 +491,16 @@
       "away_team": "CAR",
       "home_score": 30,
       "away_score": 17
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "gameday": "2026-12-06",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "PIT",
+      "away_team": "HOU",
+      "home_score": 13,
+      "away_score": 10
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

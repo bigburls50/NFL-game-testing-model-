@@ -356,17 +356,54 @@
         }
       ],
       "market_anchor": []
+    },
+    "2026_14": {
+      "v2": [
+        {
+          "kind": "single",
+          "book": "BetMGM Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_14_MIN_NE",
+              "team": "New England Patriots",
+              "home_team": "New England Patriots",
+              "away_team": "Minnesota Vikings",
+              "kickoff_utc": "2026-12-11T01:15:00.000Z",
+              "probability": 0.5210245403341575,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
+              "prediction_created_utc": "2026-12-09T11:06:34.172Z",
+              "book": "BetMGM Ontario",
+              "book_key": "betmgm_ca_on",
+              "decimal": 2.95,
+              "price": 195,
+              "quote_updated": "2026-12-09T11:05:55Z",
+              "reference_books": [
+                "betano_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.3407802134634207,
+              "edge": 0.5370223939857646,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-09T11:06:43.708Z"
+        }
+      ],
+      "market_anchor": []
     }
   },
   "summary": {
     "v2": {
       "settled": 7,
       "won": 2,
-      "pending": 0,
-      "openExposure": 0,
+      "pending": 1,
+      "openExposure": 10,
       "pnl": 4.5,
       "roi": 0.06428571428571428,
-      "tickets": 7,
+      "tickets": 8,
       "turnover": 70,
       "flat_unit_roi": 0.06428571428571431,
       "completed_week_drawdown": 0.03

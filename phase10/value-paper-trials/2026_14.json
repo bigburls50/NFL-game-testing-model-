@@ -1,0 +1,196 @@
+{
+  "version": "phase10-market-anchor-research-v1",
+  "slate": "2026_14",
+  "locked_at_utc": "2026-12-09T11:06:43.708Z",
+  "model_metadata": {
+    "version": "phase10-causal-logistic-v2",
+    "digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
+    "training_games": 2486,
+    "history_games": 2954,
+    "training_cutoff_date": "2026-12-09",
+    "training_last_season": 2025,
+    "feature_names": [
+      "home_venue",
+      "elo_difference",
+      "point_rating_difference",
+      "recent_margin_difference",
+      "opponent_adjusted_margin_difference",
+      "rest_difference"
+    ],
+    "coefficients": [
+      0.11465424762062619,
+      0.07932824252082027,
+      0.4242325105263421,
+      0.7683665169025024,
+      0.3761182848307047,
+      0.1936598408701242,
+      0.12896068003058733
+    ],
+    "validation": {
+      "holdout_seasons": [
+        2025,
+        2026
+      ],
+      "holdout": {
+        "incumbent": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        },
+        "learned": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "market_on_available_subset": {
+          "n": 433,
+          "accuracy": 0.6651270207852193,
+          "brier": 0.21137946963554122,
+          "log_loss": 0.6098341641856275
+        },
+        "learned_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "incumbent_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        }
+      },
+      "promotion_gate": {
+        "passed": true,
+        "requirements": "Lower Brier and log loss in both splits, no more than 1pp accuracy loss in either split."
+      },
+      "history_last_date": "2026-11-16"
+    }
+  },
+  "market_retrieved_at": "2026-12-09T11:06:43.690Z",
+  "market_source": "The Odds API",
+  "policy": {
+    "min_ev": 0.03,
+    "max_singles": 3,
+    "virtual_weekly_bankroll": 1000
+  },
+  "blend_model_weight": 0,
+  "model_games": 1,
+  "eligible_games": 1,
+  "games": [
+    {
+      "game_id": "2026_14_MIN_NE",
+      "home_team": "New England Patriots",
+      "away_team": "Minnesota Vikings",
+      "kickoff_utc": "2026-12-11T01:15:00.000Z",
+      "home_win_probability": 0.5210245403341575,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
+      "quotes": [
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 195,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 2.95,
+            "updated": "2026-12-09T11:05:55Z"
+          },
+          "away": {
+            "price": -235,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.425531914893617,
+            "updated": "2026-12-09T11:05:55Z"
+          },
+          "no_vig_home_probability": 0.32579625577437393
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 180,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 2.8,
+            "updated": "2026-12-09T11:06:12Z"
+          },
+          "away": {
+            "price": -222,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.4504504504504505,
+            "updated": "2026-12-09T11:06:12Z"
+          },
+          "no_vig_home_probability": 0.34124629080118696
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 180,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 2.8,
+            "updated": "2026-12-09T11:05:36Z"
+          },
+          "away": {
+            "price": -225,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.4444444444444444,
+            "updated": "2026-12-09T11:05:36Z"
+          },
+          "no_vig_home_probability": 0.3403141361256544
+        }
+      ]
+    }
+  ],
+  "strategies": {
+    "v2": {
+      "tickets": [
+        {
+          "kind": "single",
+          "book": "BetMGM Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_14_MIN_NE",
+              "team": "New England Patriots",
+              "home_team": "New England Patriots",
+              "away_team": "Minnesota Vikings",
+              "kickoff_utc": "2026-12-11T01:15:00.000Z",
+              "probability": 0.5210245403341575,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
+              "prediction_created_utc": "2026-12-09T11:06:34.172Z",
+              "book": "BetMGM Ontario",
+              "book_key": "betmgm_ca_on",
+              "decimal": 2.95,
+              "price": 195,
+              "quote_updated": "2026-12-09T11:05:55Z",
+              "reference_books": [
+                "betano_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.3407802134634207,
+              "edge": 0.5370223939857646,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-09T11:06:43.708Z"
+        }
+      ],
+      "eligible_selections": 1
+    },
+    "market_anchor": {
+      "tickets": [],
+      "eligible_selections": 0
+    }
+  },
+  "real_money_stake": 0,
+  "warning": "Paper trial only; indicative Ontario quotes, no execution. Market anchor uses other books as reference, not true known probability. No wagers. Weekly stakes fixed to virtual $1,000.",
+  "sha256": "832f1c4205dffc07a2d5d7ed6d452ddb02b36d0819a6c5222e7f2c75f893e4e3"
+}

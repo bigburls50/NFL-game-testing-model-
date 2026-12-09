@@ -2,7 +2,7 @@
   "version": "phase10-pregame-price-proxy-v1",
   "summary": {
     "v2": {
-      "tickets": 7,
+      "tickets": 8,
       "benchmarked": 5,
       "positive_same_book": 0,
       "mean_same_book_price_edge": -0.05123860503834712,
@@ -172,6 +172,18 @@
           "team": "Los Angeles Rams",
           "book_key": "betrivers_ca_on",
           "kickoff_utc": "2026-12-04T01:15:00.000Z",
+          "benchmark": null
+        }
+      ],
+      "market_anchor": []
+    },
+    "2026_14": {
+      "v2": [
+        {
+          "game_id": "2026_14_MIN_NE",
+          "team": "New England Patriots",
+          "book_key": "betmgm_ca_on",
+          "kickoff_utc": "2026-12-11T01:15:00.000Z",
           "benchmark": null
         }
       ],

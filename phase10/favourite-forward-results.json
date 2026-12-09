@@ -187,13 +187,24 @@
       "v2": 0.5750181576209589,
       "market": 0.4495284614843828,
       "outcome": "away"
+    },
+    {
+      "game_id": "2026_14_MIN_NE",
+      "home_team": "New England Patriots",
+      "away_team": "Minnesota Vikings",
+      "kickoff_utc": "2026-12-11T01:15:00.000Z",
+      "trial_sha256": "832f1c4205dffc07a2d5d7ed6d452ddb02b36d0819a6c5222e7f2c75f893e4e3",
+      "locked_at_utc": "2026-12-09T11:06:43.708Z",
+      "v2": 0.5210245403341575,
+      "market": 0.33578556090040507,
+      "outcome": "pending"
     }
   ],
   "summary": {
-    "locked": 17,
+    "locked": 18,
     "scored": 17,
     "ties": 0,
-    "pending": 0,
+    "pending": 1,
     "metrics": {
       "market": {
         "n": 17,
@@ -219,7 +230,7 @@
       },
       {
         "label": "60–75%",
-        "locked": 4,
+        "locked": 5,
         "scored": 4,
         "favourite_win_rate": 0.25,
         "market_favourite_probability": 0.6755016654062227,

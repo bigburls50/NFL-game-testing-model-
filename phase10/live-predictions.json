@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-09T14:11:13.312Z",
+  "generated_at_utc": "2026-12-09T16:59:31.300Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
     "digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
@@ -116,13 +116,13 @@
       "home_win_probability": 0.5210245403341575,
       "model_version": "phase10-causal-logistic-v2",
       "model_digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
-      "generated_at_utc": "2026-12-09T14:11:13.312Z",
+      "generated_at_utc": "2026-12-09T16:59:31.300Z",
       "team_evidence": {
         "NE": {
           "projected_qb_id": "00-0038476",
           "projected_qb_name": "Tommy DeVito",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-09T14:11:13.312Z",
+          "injury_checked_at_utc": "2026-12-09T16:59:31.300Z",
           "injury_updated_at_utc": "2026-12-09T07:01:11.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 11
@@ -131,7 +131,7 @@
           "projected_qb_id": "00-0029604",
           "projected_qb_name": "Kirk Cousins",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-09T14:11:13.312Z",
+          "injury_checked_at_utc": "2026-12-09T16:59:31.300Z",
           "injury_updated_at_utc": "2026-12-09T07:01:11.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 9

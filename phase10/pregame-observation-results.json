@@ -1,7 +1,9 @@
 {
-  "selected_games": 43,
+  "selected_games": 44,
   "scored_games": 38,
-  "pending": [],
+  "pending": [
+    "2026_14_MIN_NE"
+  ],
   "excluded": [
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
@@ -47,7 +49,7 @@
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 34,
+    "eligible_games": 35,
     "scored_games": 34,
     "metrics": {
       "v2": {

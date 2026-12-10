@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-09T22:30:34.254Z",
+  "generated_at_utc": "2026-12-10T02:12:05.230Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
     "digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
@@ -72,7 +72,7 @@
   "source_provenance": {
     "roster": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "digest": "sha256:36febe500f992de8781d6cf5f6007fe5134579169ade77bddf45d965cb3ee76f"
+      "digest": "sha256:e1ca1a8cb2253370c39673d7eec4331184a6d8ba024840fe10b4540373b24579"
     },
     "depth_chart": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
@@ -116,13 +116,13 @@
       "home_win_probability": 0.5210245403341575,
       "model_version": "phase10-causal-logistic-v2",
       "model_digest": "sha256:394cbb2a5a1d1e7269edfb55041767e62b1f2ae89fa92c1782c6120c606d9dfd",
-      "generated_at_utc": "2026-12-09T22:30:34.254Z",
+      "generated_at_utc": "2026-12-10T02:12:05.230Z",
       "team_evidence": {
         "NE": {
           "projected_qb_id": "00-0038476",
           "projected_qb_name": "Tommy DeVito",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-09T22:30:34.254Z",
+          "injury_checked_at_utc": "2026-12-10T02:12:05.230Z",
           "injury_updated_at_utc": "2026-12-09T07:01:11.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 11
@@ -131,7 +131,7 @@
           "projected_qb_id": "00-0029604",
           "projected_qb_name": "Kirk Cousins",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-09T22:30:34.254Z",
+          "injury_checked_at_utc": "2026-12-10T02:12:05.230Z",
           "injury_updated_at_utc": "2026-12-09T07:01:11.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 9

@@ -1,9 +1,7 @@
 {
   "selected_games": 44,
-  "scored_games": 38,
-  "pending": [
-    "2026_14_MIN_NE"
-  ],
+  "scored_games": 39,
+  "pending": [],
   "excluded": [
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
@@ -13,56 +11,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 38,
-      "accuracy": 0.6052631578947368,
-      "brier": 0.21365927503594562,
-      "log_loss": 0.6086065760333886
+      "n": 39,
+      "accuracy": 0.5897435897435898,
+      "brier": 0.21514151341016288,
+      "log_loss": 0.6118757898610976
     },
     "injury": {
-      "n": 38,
-      "accuracy": 0.6052631578947368,
-      "brier": 0.21434303674535643,
-      "log_loss": 0.6108012458598865
+      "n": 39,
+      "accuracy": 0.5897435897435898,
+      "brier": 0.21622708453482253,
+      "log_loss": 0.6148557286191215
     }
   },
   "player_impact_comparison": {
-    "scored_games": 31,
+    "scored_games": 32,
     "metrics": {
       "v2": {
-        "n": 31,
-        "accuracy": 0.6451612903225806,
-        "brier": 0.2050394725558628,
-        "log_loss": 0.5925350041955192
+        "n": 32,
+        "accuracy": 0.625,
+        "brier": 0.20711531940194272,
+        "log_loss": 0.5970215951679729
       },
       "injury": {
-        "n": 31,
-        "accuracy": 0.6451612903225806,
-        "brier": 0.20742103678213947,
-        "log_loss": 0.5986890217629097
+        "n": 32,
+        "accuracy": 0.625,
+        "brier": 0.2099335325244018,
+        "log_loss": 0.6040089296287581
       },
       "weighted": {
-        "n": 31,
-        "accuracy": 0.6774193548387096,
-        "brier": 0.20651545295486357,
-        "log_loss": 0.5962152474724229
+        "n": 32,
+        "accuracy": 0.65625,
+        "brier": 0.20901562510893032,
+        "log_loss": 0.6015307939601423
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 35,
-    "scored_games": 34,
+    "scored_games": 35,
     "metrics": {
       "v2": {
-        "n": 34,
-        "accuracy": 0.5588235294117647,
-        "brier": 0.23044002651967616,
-        "log_loss": 0.6460394018446636
+        "n": 35,
+        "accuracy": 0.5428571428571428,
+        "brier": 0.23161221352284025,
+        "log_loss": 0.6486127308009314
       },
       "replacement": {
-        "n": 34,
-        "accuracy": 0.5588235294117647,
-        "brier": 0.2316803365709316,
-        "log_loss": 0.6488258936573078
+        "n": 35,
+        "accuracy": 0.5428571428571428,
+        "brier": 0.23245123227928452,
+        "log_loss": 0.6505872185347449
       }
     },
     "changed_game_metrics": {
@@ -510,6 +508,16 @@
       "home_team": "SEA",
       "away_team": "DAL",
       "home_score": 36,
+      "away_score": 10
+    },
+    {
+      "game_id": "2026_14_MIN_NE",
+      "gameday": "2026-12-10",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "NE",
+      "away_team": "MIN",
+      "home_score": 9,
       "away_score": 10
     }
   ],

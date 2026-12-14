@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-14T05:11:17.455Z",
+  "generated_at_utc": "2026-12-14T08:57:28.822Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
     "digest": "sha256:f84947f85bf0a7a98cc43011505564ea170c93a452050e94af334e1baac05f46",
@@ -72,11 +72,11 @@
   "source_provenance": {
     "roster": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "digest": "sha256:d97c45c3d50dfb4757d6b3484081427db30b652278403c86572d05c019c0d251"
+      "digest": "sha256:c25a244359a1badd0d9cfd7191b80c35bdaf8717043b5e2f00b6170524545abd"
     },
     "depth_chart": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "digest": "sha256:d35ccfecb2267a8486523f126d9484410fca27c3840d104d3ffc5276f3967976",
+      "digest": "sha256:54970c4bdcff4171ff9b85b8b86bfc5d1d38ac150a589dcd2e80e0d42e46cacb",
       "columns": [
         "dt",
         "team",
@@ -116,14 +116,14 @@
       "home_win_probability": 0.6485845961554899,
       "model_version": "phase10-causal-logistic-v2",
       "model_digest": "sha256:f84947f85bf0a7a98cc43011505564ea170c93a452050e94af334e1baac05f46",
-      "generated_at_utc": "2026-12-14T05:11:17.455Z",
+      "generated_at_utc": "2026-12-14T08:57:28.822Z",
       "team_evidence": {
         "JAX": {
           "projected_qb_id": "00-0036971",
           "projected_qb_name": "Trevor Lawrence",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-14T05:11:17.455Z",
-          "injury_updated_at_utc": "2026-12-13T17:01:13.000Z",
+          "injury_checked_at_utc": "2026-12-14T08:57:28.822Z",
+          "injury_updated_at_utc": "2026-12-14T07:01:09.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 13
         },
@@ -131,8 +131,8 @@
           "projected_qb_id": "00-0034771",
           "projected_qb_name": "Mason Rudolph",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-14T05:11:17.455Z",
-          "injury_updated_at_utc": "2026-12-13T17:01:13.000Z",
+          "injury_checked_at_utc": "2026-12-14T08:57:28.822Z",
+          "injury_updated_at_utc": "2026-12-14T07:01:09.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 9
         }

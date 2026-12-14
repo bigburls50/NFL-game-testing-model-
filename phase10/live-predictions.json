@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-14T16:59:04.202Z",
+  "generated_at_utc": "2026-12-14T19:47:42.644Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
     "digest": "sha256:f84947f85bf0a7a98cc43011505564ea170c93a452050e94af334e1baac05f46",
@@ -76,7 +76,7 @@
     },
     "depth_chart": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "digest": "sha256:54970c4bdcff4171ff9b85b8b86bfc5d1d38ac150a589dcd2e80e0d42e46cacb",
+      "digest": "sha256:5b06912c6b23e55361453fc777ecfe7a319a7b06f8a715bb19db11c989b8a857",
       "columns": [
         "dt",
         "team",
@@ -116,14 +116,14 @@
       "home_win_probability": 0.6485845961554899,
       "model_version": "phase10-causal-logistic-v2",
       "model_digest": "sha256:f84947f85bf0a7a98cc43011505564ea170c93a452050e94af334e1baac05f46",
-      "generated_at_utc": "2026-12-14T16:59:04.202Z",
+      "generated_at_utc": "2026-12-14T19:47:42.644Z",
       "team_evidence": {
         "JAX": {
           "projected_qb_id": "00-0036971",
           "projected_qb_name": "Trevor Lawrence",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-14T16:59:04.202Z",
-          "injury_updated_at_utc": "2026-12-14T07:01:09.000Z",
+          "injury_checked_at_utc": "2026-12-14T19:47:42.644Z",
+          "injury_updated_at_utc": "2026-12-14T17:01:11.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 13
         },
@@ -131,8 +131,8 @@
           "projected_qb_id": "00-0034771",
           "projected_qb_name": "Mason Rudolph",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-14T16:59:04.202Z",
-          "injury_updated_at_utc": "2026-12-14T07:01:09.000Z",
+          "injury_checked_at_utc": "2026-12-14T19:47:42.644Z",
+          "injury_updated_at_utc": "2026-12-14T17:01:11.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 9
         }

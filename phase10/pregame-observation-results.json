@@ -1,8 +1,7 @@
 {
   "selected_games": 58,
-  "scored_games": 50,
+  "scored_games": 51,
   "pending": [
-    "2026_14_BUF_GB",
     "2026_14_PIT_JAX"
   ],
   "excluded": [
@@ -15,56 +14,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 50,
-      "accuracy": 0.58,
-      "brier": 0.21192175976900185,
-      "log_loss": 0.6045705360858498
+      "n": 51,
+      "accuracy": 0.5882352941176471,
+      "brier": 0.2104640463056714,
+      "log_loss": 0.601804247738343
     },
     "injury": {
-      "n": 50,
-      "accuracy": 0.58,
-      "brier": 0.21232572615317008,
-      "log_loss": 0.6059911367152481
+      "n": 51,
+      "accuracy": 0.5882352941176471,
+      "brier": 0.21064141961085828,
+      "log_loss": 0.6027242613484132
     }
   },
   "player_impact_comparison": {
-    "scored_games": 40,
+    "scored_games": 41,
     "metrics": {
       "v2": {
-        "n": 40,
-        "accuracy": 0.6,
-        "brier": 0.209144654781932,
-        "log_loss": 0.6007974989245934
+        "n": 41,
+        "accuracy": 0.6097560975609756,
+        "brier": 0.2073991357174739,
+        "log_loss": 0.597448531398701
       },
       "injury": {
-        "n": 40,
-        "accuracy": 0.6,
-        "brier": 0.21122112278452893,
-        "log_loss": 0.6061340920292821
+        "n": 41,
+        "accuracy": 0.6097560975609756,
+        "brier": 0.20915295131405914,
+        "log_loss": 0.6020669310775112
       },
       "weighted": {
-        "n": 40,
-        "accuracy": 0.625,
-        "brier": 0.2097675292962588,
-        "log_loss": 0.6027763468584164
+        "n": 41,
+        "accuracy": 0.6341463414634146,
+        "brier": 0.20801113147864483,
+        "log_loss": 0.5993883561805584
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 47,
-    "scored_games": 45,
+    "scored_games": 46,
     "metrics": {
       "v2": {
-        "n": 45,
-        "accuracy": 0.5555555555555556,
-        "brier": 0.221621622287059,
-        "log_loss": 0.6265317167499949
+        "n": 46,
+        "accuracy": 0.5652173913043478,
+        "brier": 0.21979459513166966,
+        "log_loss": 0.6229873279154952
       },
       "replacement": {
-        "n": 45,
-        "accuracy": 0.5555555555555556,
-        "brier": 0.22208122641474606,
-        "log_loss": 0.6274803266500233
+        "n": 46,
+        "accuracy": 0.5652173913043478,
+        "brier": 0.2202689247843347,
+        "log_loss": 0.6239682351883733
       }
     },
     "changed_game_metrics": {
@@ -643,6 +642,16 @@
       "away_team": "NYG",
       "home_score": 38,
       "away_score": 10
+    },
+    {
+      "game_id": "2026_14_BUF_GB",
+      "gameday": "2026-12-13",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "GB",
+      "away_team": "BUF",
+      "home_score": 37,
+      "away_score": 40
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

@@ -1,0 +1,294 @@
+{
+  "version": "phase10-market-anchor-research-v1",
+  "slate": "2026_15",
+  "locked_at_utc": "2026-12-16T08:42:48.720Z",
+  "model_metadata": {
+    "version": "phase10-causal-logistic-v2",
+    "digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+    "training_games": 2486,
+    "history_games": 2969,
+    "training_cutoff_date": "2026-12-16",
+    "training_last_season": 2025,
+    "feature_names": [
+      "home_venue",
+      "elo_difference",
+      "point_rating_difference",
+      "recent_margin_difference",
+      "opponent_adjusted_margin_difference",
+      "rest_difference"
+    ],
+    "coefficients": [
+      0.11465424762062619,
+      0.07932824252082027,
+      0.4242325105263421,
+      0.7683665169025024,
+      0.3761182848307047,
+      0.1936598408701242,
+      0.12896068003058733
+    ],
+    "validation": {
+      "holdout_seasons": [
+        2025,
+        2026
+      ],
+      "holdout": {
+        "incumbent": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        },
+        "learned": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "market_on_available_subset": {
+          "n": 433,
+          "accuracy": 0.6651270207852193,
+          "brier": 0.21137946963554122,
+          "log_loss": 0.6098341641856275
+        },
+        "learned_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "incumbent_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        }
+      },
+      "promotion_gate": {
+        "passed": true,
+        "requirements": "Lower Brier and log loss in both splits, no more than 1pp accuracy loss in either split."
+      },
+      "history_last_date": "2026-11-16"
+    }
+  },
+  "market_retrieved_at": "2026-12-16T08:42:48.708Z",
+  "market_source": "The Odds API",
+  "policy": {
+    "min_ev": 0.03,
+    "max_singles": 3,
+    "virtual_weekly_bankroll": 1000
+  },
+  "blend_model_weight": 0,
+  "model_games": 2,
+  "eligible_games": 2,
+  "games": [
+    {
+      "game_id": "2026_15_SF_LAC",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "San Francisco 49ers",
+      "kickoff_utc": "2026-12-18T01:15:00.000Z",
+      "home_win_probability": 0.21179439091853924,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+      "quotes": [
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 540,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 6.4,
+            "updated": "2026-12-16T08:42:42Z"
+          },
+          "away": {
+            "price": -835,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.1197604790419162,
+            "updated": "2026-12-16T08:42:42Z"
+          },
+          "no_vig_home_probability": 0.14890906195254022
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 500,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 6,
+            "updated": "2026-12-16T08:42:02Z"
+          },
+          "away": {
+            "price": -650,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.1538461538461537,
+            "updated": "2026-12-16T08:42:02Z"
+          },
+          "no_vig_home_probability": 0.16129032258064513
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 480,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 5.8,
+            "updated": "2026-12-16T08:41:41Z"
+          },
+          "away": {
+            "price": -714,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.1400560224089635,
+            "updated": "2026-12-16T08:41:41Z"
+          },
+          "no_vig_home_probability": 0.164271876009041
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "home_team": "Buffalo Bills",
+      "away_team": "Chicago Bears",
+      "kickoff_utc": "2026-12-20T01:20:00.000Z",
+      "home_win_probability": 0.5982531471951784,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+      "quotes": [
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": -143,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.6993006993006992,
+            "updated": "2026-12-16T08:42:42Z"
+          },
+          "away": {
+            "price": 118,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 2.1799999999999997,
+            "updated": "2026-12-16T08:42:42Z"
+          },
+          "no_vig_home_probability": 0.5619569528067202
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": -154,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.6493506493506493,
+            "updated": "2026-12-16T08:41:41Z"
+          },
+          "away": {
+            "price": 127,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 2.27,
+            "updated": "2026-12-16T08:41:41Z"
+          },
+          "no_vig_home_probability": 0.5791775738096027
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": -155,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.6451612903225805,
+            "updated": "2026-12-16T08:42:02Z"
+          },
+          "away": {
+            "price": 130,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 2.3,
+            "updated": "2026-12-16T08:42:02Z"
+          },
+          "no_vig_home_probability": 0.5829926410466066
+        }
+      ]
+    }
+  ],
+  "strategies": {
+    "v2": {
+      "tickets": [
+        {
+          "kind": "single",
+          "book": "BetRivers Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_15_SF_LAC",
+              "team": "Los Angeles Chargers",
+              "home_team": "Los Angeles Chargers",
+              "away_team": "San Francisco 49ers",
+              "kickoff_utc": "2026-12-18T01:15:00.000Z",
+              "probability": 0.21179439091853924,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+              "prediction_created_utc": "2026-12-16T08:42:41.876Z",
+              "book": "BetRivers Ontario",
+              "book_key": "betrivers_ca_on",
+              "decimal": 6.4,
+              "price": 540,
+              "quote_updated": "2026-12-16T08:42:42Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betano_ca_on"
+              ],
+              "reference_home_probability": 0.16278109929484308,
+              "edge": 0.3554841018786512,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-16T08:42:48.720Z"
+        }
+      ],
+      "eligible_selections": 1
+    },
+    "market_anchor": {
+      "tickets": [
+        {
+          "kind": "single",
+          "book": "BetRivers Ontario",
+          "stake": 1.93,
+          "legs": [
+            {
+              "gameId": "2026_15_SF_LAC",
+              "team": "Los Angeles Chargers",
+              "home_team": "Los Angeles Chargers",
+              "away_team": "San Francisco 49ers",
+              "kickoff_utc": "2026-12-18T01:15:00.000Z",
+              "probability": 0.1627810992948431,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+              "prediction_created_utc": "2026-12-16T08:42:41.876Z",
+              "book": "BetRivers Ontario",
+              "book_key": "betrivers_ca_on",
+              "decimal": 6.4,
+              "price": 540,
+              "quote_updated": "2026-12-16T08:42:42Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betano_ca_on"
+              ],
+              "reference_home_probability": 0.16278109929484308,
+              "edge": 0.04179903548699593,
+              "stake": 1.93
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-16T08:42:48.720Z"
+        }
+      ],
+      "eligible_selections": 1
+    }
+  },
+  "real_money_stake": 0,
+  "warning": "Paper trial only; indicative Ontario quotes, no execution. Market anchor uses other books as reference, not true known probability. No wagers. Weekly stakes fixed to virtual $1,000.",
+  "sha256": "dbd4df647f99953062671a16d7f547341c19b043e2ce0d04d1b27fcacaefd830"
+}

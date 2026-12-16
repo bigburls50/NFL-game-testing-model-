@@ -2,7 +2,7 @@
   "version": "phase10-pregame-price-proxy-v1",
   "summary": {
     "v2": {
-      "tickets": 8,
+      "tickets": 9,
       "benchmarked": 6,
       "positive_same_book": 0,
       "mean_same_book_price_edge": -0.042698837531955934,
@@ -10,7 +10,7 @@
       "mean_minutes_before_kickoff": 113.44720555555556
     },
     "market_anchor": {
-      "tickets": 3,
+      "tickets": 4,
       "benchmarked": 3,
       "positive_same_book": 1,
       "mean_same_book_price_edge": 0.057434245840042863,
@@ -197,6 +197,26 @@
         }
       ],
       "market_anchor": []
+    },
+    "2026_15": {
+      "v2": [
+        {
+          "game_id": "2026_15_SF_LAC",
+          "team": "Los Angeles Chargers",
+          "book_key": "betrivers_ca_on",
+          "kickoff_utc": "2026-12-18T01:15:00.000Z",
+          "benchmark": null
+        }
+      ],
+      "market_anchor": [
+        {
+          "game_id": "2026_15_SF_LAC",
+          "team": "Los Angeles Chargers",
+          "book_key": "betrivers_ca_on",
+          "kickoff_utc": "2026-12-18T01:15:00.000Z",
+          "benchmark": null
+        }
+      ]
     }
   },
   "real_money_stake": 0,

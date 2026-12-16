@@ -395,17 +395,87 @@
         }
       ],
       "market_anchor": []
+    },
+    "2026_15": {
+      "v2": [
+        {
+          "kind": "single",
+          "book": "BetRivers Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_15_SF_LAC",
+              "team": "Los Angeles Chargers",
+              "home_team": "Los Angeles Chargers",
+              "away_team": "San Francisco 49ers",
+              "kickoff_utc": "2026-12-18T01:15:00.000Z",
+              "probability": 0.21179439091853924,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+              "prediction_created_utc": "2026-12-16T08:42:41.876Z",
+              "book": "BetRivers Ontario",
+              "book_key": "betrivers_ca_on",
+              "decimal": 6.4,
+              "price": 540,
+              "quote_updated": "2026-12-16T08:42:42Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betano_ca_on"
+              ],
+              "reference_home_probability": 0.16278109929484308,
+              "edge": 0.3554841018786512,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-16T08:42:48.720Z"
+        }
+      ],
+      "market_anchor": [
+        {
+          "kind": "single",
+          "book": "BetRivers Ontario",
+          "stake": 1.93,
+          "legs": [
+            {
+              "gameId": "2026_15_SF_LAC",
+              "team": "Los Angeles Chargers",
+              "home_team": "Los Angeles Chargers",
+              "away_team": "San Francisco 49ers",
+              "kickoff_utc": "2026-12-18T01:15:00.000Z",
+              "probability": 0.1627810992948431,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:dce06f95905f474358d54a3bf52ec21ef95a493fb5b108a642a55153e6d555c3",
+              "prediction_created_utc": "2026-12-16T08:42:41.876Z",
+              "book": "BetRivers Ontario",
+              "book_key": "betrivers_ca_on",
+              "decimal": 6.4,
+              "price": 540,
+              "quote_updated": "2026-12-16T08:42:42Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betano_ca_on"
+              ],
+              "reference_home_probability": 0.16278109929484308,
+              "edge": 0.04179903548699593,
+              "stake": 1.93
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-16T08:42:48.720Z"
+        }
+      ]
     }
   },
   "summary": {
     "v2": {
       "settled": 8,
       "won": 2,
-      "pending": 0,
-      "openExposure": 0,
+      "pending": 1,
+      "openExposure": 10,
       "pnl": -5.5,
       "roi": -0.06875,
-      "tickets": 8,
+      "tickets": 9,
       "turnover": 80,
       "flat_unit_roi": -0.06874999999999998,
       "completed_week_drawdown": 0.03
@@ -413,11 +483,11 @@
     "market_anchor": {
       "settled": 3,
       "won": 0,
-      "pending": 0,
-      "openExposure": 0,
+      "pending": 1,
+      "openExposure": 1.93,
       "pnl": -6.65,
       "roi": -1,
-      "tickets": 3,
+      "tickets": 4,
       "turnover": 6.65,
       "flat_unit_roi": -1,
       "completed_week_drawdown": 0.006649999999999977

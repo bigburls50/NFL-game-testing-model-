@@ -198,13 +198,35 @@
       "v2": 0.5210245403341575,
       "market": 0.33578556090040507,
       "outcome": "away"
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "San Francisco 49ers",
+      "kickoff_utc": "2026-12-18T01:15:00.000Z",
+      "trial_sha256": "dbd4df647f99953062671a16d7f547341c19b043e2ce0d04d1b27fcacaefd830",
+      "locked_at_utc": "2026-12-16T08:42:48.720Z",
+      "v2": 0.21179439091853924,
+      "market": 0.15815708684740878,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "home_team": "Buffalo Bills",
+      "away_team": "Chicago Bears",
+      "kickoff_utc": "2026-12-20T01:20:00.000Z",
+      "trial_sha256": "dbd4df647f99953062671a16d7f547341c19b043e2ce0d04d1b27fcacaefd830",
+      "locked_at_utc": "2026-12-16T08:42:48.720Z",
+      "v2": 0.5982531471951784,
+      "market": 0.5747090558876432,
+      "outcome": "pending"
     }
   ],
   "summary": {
-    "locked": 18,
+    "locked": 20,
     "scored": 18,
     "ties": 0,
-    "pending": 0,
+    "pending": 2,
     "metrics": {
       "market": {
         "n": 18,
@@ -222,7 +244,7 @@
     "bands": [
       {
         "label": "50–60%",
-        "locked": 6,
+        "locked": 7,
         "scored": 6,
         "favourite_win_rate": 0.8333333333333334,
         "market_favourite_probability": 0.5715669615101944,
@@ -238,7 +260,7 @@
       },
       {
         "label": "75–100%",
-        "locked": 7,
+        "locked": 8,
         "scored": 7,
         "favourite_win_rate": 0.8571428571428571,
         "market_favourite_probability": 0.8355432270693303,

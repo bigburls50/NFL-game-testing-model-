@@ -3,19 +3,19 @@
   "summary": {
     "v2": {
       "tickets": 9,
-      "benchmarked": 6,
-      "positive_same_book": 0,
-      "mean_same_book_price_edge": -0.042698837531955934,
-      "mean_fair_price_edge": -0.02737673006782676,
-      "mean_minutes_before_kickoff": 113.44720555555556
+      "benchmarked": 7,
+      "positive_same_book": 1,
+      "mean_same_book_price_edge": -0.016190840333513225,
+      "mean_fair_price_edge": 0.012262139825615383,
+      "mean_minutes_before_kickoff": 122.79773333333333
     },
     "market_anchor": {
       "tickets": 4,
-      "benchmarked": 3,
-      "positive_same_book": 1,
-      "mean_same_book_price_edge": 0.057434245840042863,
-      "mean_fair_price_edge": 0.0755463653290418,
-      "mean_minutes_before_kickoff": 115.88661666666667
+      "benchmarked": 4,
+      "positive_same_book": 2,
+      "mean_same_book_price_edge": 0.0787899700943179,
+      "mean_fair_price_edge": 0.11918361379334841,
+      "mean_minutes_before_kickoff": 131.6401875
     }
   },
   "slates": {
@@ -205,7 +205,16 @@
           "team": "Los Angeles Chargers",
           "book_key": "betrivers_ca_on",
           "kickoff_utc": "2026-12-18T01:15:00.000Z",
-          "benchmark": null
+          "benchmark": {
+            "captured_at_utc": "2026-12-17T22:16:05.946Z",
+            "minutes_before_kickoff": 178.9009,
+            "locked_decimal": 6.4,
+            "later_decimal": 5.6,
+            "same_book_price_edge": 0.14285714285714302,
+            "reference_fair_probability": 0.1953273998728544,
+            "fair_price_edge": 0.25009535918626824,
+            "checkpoint_sha256": "c98c696f52d1eb9358b1f32f28abaa525a12ed61ef67c22a0ba7dfcc0077ebc5"
+          }
         }
       ],
       "market_anchor": [
@@ -214,7 +223,16 @@
           "team": "Los Angeles Chargers",
           "book_key": "betrivers_ca_on",
           "kickoff_utc": "2026-12-18T01:15:00.000Z",
-          "benchmark": null
+          "benchmark": {
+            "captured_at_utc": "2026-12-17T22:16:05.946Z",
+            "minutes_before_kickoff": 178.9009,
+            "locked_decimal": 6.4,
+            "later_decimal": 5.6,
+            "same_book_price_edge": 0.14285714285714302,
+            "reference_fair_probability": 0.1953273998728544,
+            "fair_price_edge": 0.25009535918626824,
+            "checkpoint_sha256": "c98c696f52d1eb9358b1f32f28abaa525a12ed61ef67c22a0ba7dfcc0077ebc5"
+          }
         }
       ]
     }

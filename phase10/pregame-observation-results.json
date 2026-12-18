@@ -1,9 +1,7 @@
 {
   "selected_games": 59,
-  "scored_games": 52,
-  "pending": [
-    "2026_15_SF_LAC"
-  ],
+  "scored_games": 53,
+  "pending": [],
   "excluded": [
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
@@ -14,56 +12,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 52,
-      "accuracy": 0.5961538461538461,
-      "brier": 0.20879152207016236,
-      "log_loss": 0.5985572974888703
+      "n": 53,
+      "accuracy": 0.6037735849056604,
+      "brier": 0.20569841531458483,
+      "log_loss": 0.5917542597613265
     },
     "injury": {
-      "n": 52,
-      "accuracy": 0.5961538461538461,
-      "brier": 0.20893701028079,
-      "log_loss": 0.5993970676684918
+      "n": 53,
+      "accuracy": 0.6037735849056604,
+      "brier": 0.20581015192496224,
+      "log_loss": 0.5924846820808467
     }
   },
   "player_impact_comparison": {
-    "scored_games": 42,
+    "scored_games": 43,
     "metrics": {
       "v2": {
-        "n": 42,
-        "accuracy": 0.6190476190476191,
-        "brier": 0.205401365487515,
-        "log_loss": 0.593532205288393
+        "n": 43,
+        "accuracy": 0.627906976744186,
+        "brier": 0.20166777243023684,
+        "log_loss": 0.5852639283730593
       },
       "injury": {
-        "n": 42,
-        "accuracy": 0.6190476190476191,
-        "brier": 0.2070781699600889,
-        "log_loss": 0.5979631991469156
+        "n": 43,
+        "accuracy": 0.627906976744186,
+        "brier": 0.2032673640871082,
+        "log_loss": 0.5894766278068316
       },
       "weighted": {
-        "n": 42,
-        "accuracy": 0.6428571428571429,
-        "brier": 0.20615289211481663,
-        "log_loss": 0.5957619460198121
+        "n": 43,
+        "accuracy": 0.6511627906976745,
+        "brier": 0.20244694685254916,
+        "log_loss": 0.5875759256132524
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 48,
-    "scored_games": 47,
+    "scored_games": 48,
     "metrics": {
       "v2": {
-        "n": 47,
-        "accuracy": 0.574468085106383,
-        "brier": 0.2177456204705533,
-        "log_loss": 0.6189442535931604
+        "n": 48,
+        "accuracy": 0.5833333333333334,
+        "brier": 0.2141437713779283,
+        "log_loss": 0.611007837850158
       },
       "replacement": {
-        "n": 47,
-        "accuracy": 0.574468085106383,
-        "brier": 0.21819861037692545,
-        "log_loss": 0.6198796041419385
+        "n": 48,
+        "accuracy": 0.5833333333333334,
+        "brier": 0.21446766477087595,
+        "log_loss": 0.6115562938882516
       }
     },
     "changed_game_metrics": {
@@ -662,6 +660,16 @@
       "away_team": "PIT",
       "home_score": 27,
       "away_score": 9
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "gameday": "2026-12-17",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "LAC",
+      "away_team": "SF",
+      "home_score": 21,
+      "away_score": 31
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

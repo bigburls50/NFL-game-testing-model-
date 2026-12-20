@@ -1,9 +1,7 @@
 {
-  "selected_games": 72,
-  "scored_games": 53,
+  "selected_games": 73,
+  "scored_games": 55,
   "pending": [
-    "2026_15_SEA_PHI",
-    "2026_15_CHI_BUF",
     "2026_15_ATL_WAS",
     "2026_15_BAL_PIT",
     "2026_15_CIN_CAR",
@@ -14,7 +12,8 @@
     "2026_15_NO_TB",
     "2026_15_NYJ_ARI",
     "2026_15_DAL_LA",
-    "2026_15_DEN_LV"
+    "2026_15_DEN_LV",
+    "2026_15_DET_MIN"
   ],
   "excluded": [
     "2026_12_NE_LAC",
@@ -26,56 +25,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 53,
-      "accuracy": 0.6037735849056604,
-      "brier": 0.20569841531458483,
-      "log_loss": 0.5917542597613265
+      "n": 55,
+      "accuracy": 0.6181818181818182,
+      "brier": 0.2018089021921171,
+      "log_loss": 0.5834063745924469
     },
     "injury": {
-      "n": 53,
-      "accuracy": 0.6037735849056604,
-      "brier": 0.20581015192496224,
-      "log_loss": 0.5924846820808467
+      "n": 55,
+      "accuracy": 0.6181818181818182,
+      "brier": 0.2016238174236111,
+      "log_loss": 0.5834315521140324
     }
   },
   "player_impact_comparison": {
-    "scored_games": 43,
+    "scored_games": 44,
     "metrics": {
       "v2": {
-        "n": 43,
-        "accuracy": 0.627906976744186,
-        "brier": 0.20166777243023684,
-        "log_loss": 0.5852639283730593
+        "n": 44,
+        "accuracy": 0.6363636363636364,
+        "brier": 0.19790425658306932,
+        "log_loss": 0.5767496014485739
       },
       "injury": {
-        "n": 43,
-        "accuracy": 0.627906976744186,
-        "brier": 0.2032673640871082,
-        "log_loss": 0.5894766278068316
+        "n": 44,
+        "accuracy": 0.6363636363636364,
+        "brier": 0.19939997550769117,
+        "log_loss": 0.5806435212981701
       },
       "weighted": {
-        "n": 43,
-        "accuracy": 0.6511627906976745,
-        "brier": 0.20244694685254916,
-        "log_loss": 0.5875759256132524
+        "n": 44,
+        "accuracy": 0.6590909090909091,
+        "brier": 0.1985583186497867,
+        "log_loss": 0.5786506069456097
       }
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 58,
-    "scored_games": 48,
+    "eligible_games": 59,
+    "scored_games": 50,
     "metrics": {
       "v2": {
-        "n": 48,
-        "accuracy": 0.5833333333333334,
-        "brier": 0.2141437713779283,
-        "log_loss": 0.611007837850158
+        "n": 50,
+        "accuracy": 0.6,
+        "brier": 0.20952749270068008,
+        "log_loss": 0.6010550210408373
       },
       "replacement": {
-        "n": 48,
-        "accuracy": 0.5833333333333334,
-        "brier": 0.21446766477087595,
-        "log_loss": 0.6115562938882516
+        "n": 50,
+        "accuracy": 0.6,
+        "brier": 0.20972497991804936,
+        "log_loss": 0.6012843866659481
       }
     },
     "changed_game_metrics": {
@@ -684,6 +683,26 @@
       "away_team": "SF",
       "home_score": 21,
       "away_score": 31
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "gameday": "2026-12-19",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "PHI",
+      "away_team": "SEA",
+      "home_score": 17,
+      "away_score": 25
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "gameday": "2026-12-19",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "home_score": 34,
+      "away_score": 28
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

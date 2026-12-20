@@ -1,12 +1,12 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-19T21:29:42.417Z",
+  "generated_at_utc": "2026-12-20T05:19:49.310Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
-    "digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
+    "digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
     "training_games": 2486,
-    "history_games": 2970,
-    "training_cutoff_date": "2026-12-19",
+    "history_games": 2972,
+    "training_cutoff_date": "2026-12-20",
     "training_last_season": 2025,
     "feature_names": [
       "home_venue",
@@ -100,88 +100,6 @@
   "errors": [],
   "games": [
     {
-      "game_id": "2026_15_SEA_PHI",
-      "season": 2026,
-      "week": 15,
-      "home_team": "PHI",
-      "away_team": "SEA",
-      "kickoff_utc": "2026-12-19T22:00:00.000Z",
-      "location": "Home",
-      "home_rest": "6",
-      "away_rest": "6",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-      "status": "provisional",
-      "home_win_probability": 0.18992913192784552,
-      "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
-      "team_evidence": {
-        "PHI": {
-          "projected_qb_id": "00-0039398",
-          "projected_qb_name": "Joe Milton III",
-          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
-          "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
-          "injury_timestamp_basis": "dataset_last_modified",
-          "injury_rows": 18
-        },
-        "SEA": {
-          "projected_qb_id": "00-0034869",
-          "projected_qb_name": "Sam Darnold",
-          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
-          "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
-          "injury_timestamp_basis": "dataset_last_modified",
-          "injury_rows": 12
-        }
-      },
-      "betting_status": "hold",
-      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
-    },
-    {
-      "game_id": "2026_15_CHI_BUF",
-      "season": 2026,
-      "week": 15,
-      "home_team": "BUF",
-      "away_team": "CHI",
-      "kickoff_utc": "2026-12-20T01:20:00.000Z",
-      "location": "Home",
-      "home_rest": "6",
-      "away_rest": "6",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-      "status": "provisional",
-      "home_win_probability": 0.5982531471951784,
-      "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
-      "team_evidence": {
-        "BUF": {
-          "projected_qb_id": "00-0034857",
-          "projected_qb_name": "Josh Allen",
-          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
-          "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
-          "injury_timestamp_basis": "dataset_last_modified",
-          "injury_rows": 7
-        },
-        "CHI": {
-          "projected_qb_id": "00-0039918",
-          "projected_qb_name": "Caleb Williams",
-          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
-          "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
-          "injury_timestamp_basis": "dataset_last_modified",
-          "injury_rows": 8
-        }
-      },
-      "betting_status": "hold",
-      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
-    },
-    {
       "game_id": "2026_15_CIN_CAR",
       "season": 2026,
       "week": 15,
@@ -197,14 +115,14 @@
       "status": "provisional",
       "home_win_probability": 0.4358373654050273,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "CAR": {
           "projected_qb_id": "00-0039150",
           "projected_qb_name": "Bryce Young",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 10
@@ -213,7 +131,7 @@
           "projected_qb_id": "00-0036442",
           "projected_qb_name": "Joe Burrow",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 6
@@ -238,14 +156,14 @@
       "status": "provisional",
       "home_win_probability": 0.7914574385093242,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "GB": {
           "projected_qb_id": "00-0036264",
           "projected_qb_name": "Jordan Love",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 10
@@ -254,7 +172,7 @@
           "projected_qb_id": "00-0040014",
           "projected_qb_name": "Kyle McCord",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 14
@@ -297,14 +215,14 @@
       "status": "provisional",
       "home_win_probability": 0.49514534162457163,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "NYG": {
           "projected_qb_id": "00-0039923",
           "projected_qb_name": "J.J. McCarthy",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 10
@@ -313,7 +231,7 @@
           "projected_qb_id": "00-0040668",
           "projected_qb_name": "Shedeur Sanders",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 9
@@ -338,14 +256,14 @@
       "status": "provisional",
       "home_win_probability": 0.6802897720471748,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "PIT": {
           "projected_qb_id": "00-0034771",
           "projected_qb_name": "Mason Rudolph",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 12
@@ -354,7 +272,7 @@
           "projected_qb_id": "00-0033119",
           "projected_qb_name": "Jacoby Brissett",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 17
@@ -397,14 +315,14 @@
       "status": "provisional",
       "home_win_probability": 0.4404965268155154,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "TEN": {
           "projected_qb_id": "00-0040676",
           "projected_qb_name": "Cam Ward",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 12
@@ -413,7 +331,7 @@
           "projected_qb_id": "00-0039164",
           "projected_qb_name": "Anthony Richardson",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 13
@@ -438,14 +356,14 @@
       "status": "provisional",
       "home_win_probability": 0.6864444161841728,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "WAS": {
           "projected_qb_id": "00-0039910",
           "projected_qb_name": "Jayden Daniels",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 14
@@ -454,7 +372,7 @@
           "projected_qb_id": "00-0027973",
           "projected_qb_name": "Andy Dalton",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 20
@@ -479,14 +397,14 @@
       "status": "provisional",
       "home_win_probability": 0.4926047781016375,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "ARI": {
           "projected_qb_id": "00-0039577",
           "projected_qb_name": "Kedon Slovis",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 13
@@ -495,7 +413,7 @@
           "projected_qb_id": "00-0030565",
           "projected_qb_name": "Geno Smith",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 6
@@ -520,14 +438,14 @@
       "status": "provisional",
       "home_win_probability": 0.7006871523305097,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "LA": {
           "projected_qb_id": "00-0026498",
           "projected_qb_name": "Matthew Stafford",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 10
@@ -536,7 +454,7 @@
           "projected_qb_id": "00-0033077",
           "projected_qb_name": "Dak Prescott",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 7
@@ -561,14 +479,14 @@
       "status": "provisional",
       "home_win_probability": 0.2429321926009106,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "LV": {
           "projected_qb_id": "00-0041562",
           "projected_qb_name": "Fernando Mendoza",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 11
@@ -577,7 +495,7 @@
           "projected_qb_id": "00-0039732",
           "projected_qb_name": "Bo Nix",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 9
@@ -602,14 +520,14 @@
       "status": "provisional",
       "home_win_probability": 0.5112343101216913,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "MIN": {
           "projected_qb_id": "00-0029604",
           "projected_qb_name": "Kirk Cousins",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 8
@@ -618,7 +536,7 @@
           "projected_qb_id": "00-0033106",
           "projected_qb_name": "Jared Goff",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 11
@@ -643,14 +561,14 @@
       "status": "provisional",
       "home_win_probability": 0.629018426507577,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:116f24c16af5b557270cece74d7651ebc15748d7c8b22214210cfc5514642c31",
-      "generated_at_utc": "2026-12-19T21:29:42.417Z",
+      "model_digest": "sha256:bce0165dfa313af98fbf6ce9116183930ef34ab02ff9e8d3b056bfa09e478133",
+      "generated_at_utc": "2026-12-20T05:19:49.310Z",
       "team_evidence": {
         "KC": {
           "projected_qb_id": "00-0033873",
           "projected_qb_name": "Patrick Mahomes",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 11
@@ -659,7 +577,7 @@
           "projected_qb_id": "00-0038476",
           "projected_qb_name": "Tommy DeVito",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-19T21:29:42.417Z",
+          "injury_checked_at_utc": "2026-12-20T05:19:49.310Z",
           "injury_updated_at_utc": "2026-12-19T17:01:20.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 13

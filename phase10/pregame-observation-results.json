@@ -1,8 +1,8 @@
 {
-  "selected_games": 73,
-  "scored_games": 63,
+  "selected_games": 74,
+  "scored_games": 64,
   "pending": [
-    "2026_15_DET_MIN"
+    "2026_15_NE_KC"
   ],
   "excluded": [
     "2026_12_NE_LAC",
@@ -17,56 +17,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 63,
-      "accuracy": 0.6031746031746031,
-      "brier": 0.2046293824806737,
-      "log_loss": 0.5896303567146876
+      "n": 64,
+      "accuracy": 0.59375,
+      "brier": 0.2055158065020007,
+      "log_loss": 0.5916028834245365
     },
     "injury": {
-      "n": 63,
-      "accuracy": 0.5873015873015873,
-      "brier": 0.204804173756862,
-      "log_loss": 0.5903517147104147
+      "n": 64,
+      "accuracy": 0.578125,
+      "brier": 0.20646884647098515,
+      "log_loss": 0.5938837705017324
     }
   },
   "player_impact_comparison": {
-    "scored_games": 49,
+    "scored_games": 50,
     "metrics": {
       "v2": {
-        "n": 49,
-        "accuracy": 0.6122448979591837,
-        "brier": 0.20194938407625013,
-        "log_loss": 0.5855819181801102
+        "n": 50,
+        "accuracy": 0.6,
+        "brier": 0.20313760679163714,
+        "log_loss": 0.5881877211394084
       },
       "injury": {
-        "n": 49,
-        "accuracy": 0.6122448979591837,
-        "brier": 0.2029877974928344,
-        "log_loss": 0.5884118365935226
+        "n": 50,
+        "accuracy": 0.6,
+        "brier": 0.20515490609219258,
+        "log_loss": 0.592971665568747
       },
       "weighted": {
-        "n": 49,
-        "accuracy": 0.6326530612244898,
-        "brier": 0.202487499595577,
-        "log_loss": 0.5870992229654076
+        "n": 50,
+        "accuracy": 0.62,
+        "brier": 0.2041013078447354,
+        "log_loss": 0.5905491600852905
       }
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 59,
-    "scored_games": 57,
+    "eligible_games": 60,
+    "scored_games": 58,
     "metrics": {
       "v2": {
-        "n": 57,
-        "accuracy": 0.5789473684210527,
-        "brier": 0.21098029198844637,
-        "log_loss": 0.6040990855050382
+        "n": 58,
+        "accuracy": 0.5689655172413793,
+        "brier": 0.21184891660667315,
+        "log_loss": 0.6060262058609
       },
       "replacement": {
-        "n": 57,
-        "accuracy": 0.5789473684210527,
-        "brier": 0.21148679163824993,
-        "log_loss": 0.604981568800438
+        "n": 58,
+        "accuracy": 0.5689655172413793,
+        "brier": 0.21229520444249647,
+        "log_loss": 0.6067904761721091
       }
     },
     "changed_game_metrics": {
@@ -805,6 +805,16 @@
       "away_team": "DEN",
       "home_score": 30,
       "away_score": 31
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "gameday": "2026-12-20",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "MIN",
+      "away_team": "DET",
+      "home_score": 24,
+      "away_score": 27
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

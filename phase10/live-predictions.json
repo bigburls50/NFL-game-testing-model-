@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-21T10:54:14.067Z",
+  "generated_at_utc": "2026-12-21T21:10:13.144Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
     "digest": "sha256:3abbc4caffd4a6d79958d14b786bc057868ad2e62fee5aff1fb7492461823eaa",
@@ -76,7 +76,7 @@
     },
     "depth_chart": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "digest": "sha256:c204bf73559cf086c77e0bf9cafe37b29b21d17b960d193f475700a98ce918d3",
+      "digest": "sha256:bb56efd7b101fdf515346ff9ea1bcad144909c8793967f81f24e4153162cde64",
       "columns": [
         "dt",
         "team",
@@ -116,14 +116,14 @@
       "home_win_probability": 0.629018426507577,
       "model_version": "phase10-causal-logistic-v2",
       "model_digest": "sha256:3abbc4caffd4a6d79958d14b786bc057868ad2e62fee5aff1fb7492461823eaa",
-      "generated_at_utc": "2026-12-21T10:54:14.067Z",
+      "generated_at_utc": "2026-12-21T21:10:13.144Z",
       "team_evidence": {
         "KC": {
           "projected_qb_id": "00-0033873",
           "projected_qb_name": "Patrick Mahomes",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-21T10:54:14.067Z",
-          "injury_updated_at_utc": "2026-12-21T07:01:23.000Z",
+          "injury_checked_at_utc": "2026-12-21T21:10:13.144Z",
+          "injury_updated_at_utc": "2026-12-21T17:01:24.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 12
         },
@@ -131,8 +131,8 @@
           "projected_qb_id": "00-0038476",
           "projected_qb_name": "Tommy DeVito",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-21T10:54:14.067Z",
-          "injury_updated_at_utc": "2026-12-21T07:01:23.000Z",
+          "injury_checked_at_utc": "2026-12-21T21:10:13.144Z",
+          "injury_updated_at_utc": "2026-12-21T17:01:24.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 13
         }

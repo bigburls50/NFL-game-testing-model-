@@ -1,0 +1,585 @@
+{
+  "version": "phase10-market-anchor-research-v1",
+  "slate": "2026_16",
+  "locked_at_utc": "2026-12-23T10:28:39.179Z",
+  "model_metadata": {
+    "version": "phase10-causal-logistic-v2",
+    "digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+    "training_games": 2486,
+    "history_games": 2985,
+    "training_cutoff_date": "2026-12-23",
+    "training_last_season": 2025,
+    "feature_names": [
+      "home_venue",
+      "elo_difference",
+      "point_rating_difference",
+      "recent_margin_difference",
+      "opponent_adjusted_margin_difference",
+      "rest_difference"
+    ],
+    "coefficients": [
+      0.11465424762062619,
+      0.07932824252082027,
+      0.4242325105263421,
+      0.7683665169025024,
+      0.3761182848307047,
+      0.1936598408701242,
+      0.12896068003058733
+    ],
+    "validation": {
+      "holdout_seasons": [
+        2025,
+        2026
+      ],
+      "holdout": {
+        "incumbent": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        },
+        "learned": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "market_on_available_subset": {
+          "n": 433,
+          "accuracy": 0.6651270207852193,
+          "brier": 0.21137946963554122,
+          "log_loss": 0.6098341641856275
+        },
+        "learned_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "incumbent_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        }
+      },
+      "promotion_gate": {
+        "passed": true,
+        "requirements": "Lower Brier and log loss in both splits, no more than 1pp accuracy loss in either split."
+      },
+      "history_last_date": "2026-11-16"
+    }
+  },
+  "market_retrieved_at": "2026-12-23T10:28:39.156Z",
+  "market_source": "The Odds API",
+  "policy": {
+    "min_ev": 0.03,
+    "max_singles": 3,
+    "virtual_weekly_bankroll": 1000
+  },
+  "blend_model_weight": 0,
+  "model_games": 6,
+  "eligible_games": 6,
+  "games": [
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "kickoff_utc": "2026-12-25T01:15:00.000Z",
+      "home_win_probability": 0.334253509706747,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "quotes": [
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 280,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 3.8,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "away": {
+            "price": -350,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.2857142857142856,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "no_vig_home_probability": 0.2528089887640449
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 275,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 3.75,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "away": {
+            "price": -357,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.280112044817927,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "no_vig_home_probability": 0.2544897675066128
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 265,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 3.65,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "away": {
+            "price": -345,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.289855072463768,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "no_vig_home_probability": 0.2611119260671849
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "kickoff_utc": "2026-12-25T18:00:00.000Z",
+      "home_win_probability": 0.6281126721916814,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "quotes": [
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": -175,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.5714285714285714,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "away": {
+            "price": 145,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 2.45,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "no_vig_home_probability": 0.6092362344582594
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": -177,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.5649717514124295,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "away": {
+            "price": 145,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 2.45,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "no_vig_home_probability": 0.610215999437135
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": -185,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.5405405405405406,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "away": {
+            "price": 155,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 2.55,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "no_vig_home_probability": 0.6233894945490583
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "home_team": "Denver Broncos",
+      "away_team": "Buffalo Bills",
+      "kickoff_utc": "2026-12-25T21:30:00.000Z",
+      "home_win_probability": 0.4180626988335202,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "quotes": [
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 145,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 2.45,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "away": {
+            "price": -175,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.5714285714285714,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "no_vig_home_probability": 0.3907637655417407
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 145,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 2.45,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "away": {
+            "price": -180,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.5555555555555556,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "no_vig_home_probability": 0.3883495145631068
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 140,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 2.4,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "away": {
+            "price": -175,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.5714285714285714,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "no_vig_home_probability": 0.3956834532374101
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "home_team": "Seattle Seahawks",
+      "away_team": "Los Angeles Rams",
+      "kickoff_utc": "2026-12-26T01:15:00.000Z",
+      "home_win_probability": 0.6559425367277809,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "quotes": [
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": -189,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.529100529100529,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "away": {
+            "price": 157,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 2.5700000000000003,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "no_vig_home_probability": 0.6269668142449628
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": -190,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.526315789473684,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "away": {
+            "price": 160,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 2.6,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "no_vig_home_probability": 0.6301020408163265
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": -205,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.4878048780487805,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "away": {
+            "price": 165,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 2.65,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "no_vig_home_probability": 0.6404361921603301
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "home_team": "Indianapolis Colts",
+      "away_team": "Cincinnati Bengals",
+      "kickoff_utc": "2026-12-26T21:30:00.000Z",
+      "home_win_probability": 0.3970833298593276,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "quotes": [
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 275,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 3.75,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "away": {
+            "price": -345,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.289855072463768,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "no_vig_home_probability": 0.2559309849029475
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 270,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 3.7,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "away": {
+            "price": -360,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.2777777777777777,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "no_vig_home_probability": 0.25669642857142855
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 270,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 3.7,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "away": {
+            "price": -350,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.2857142857142856,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "no_vig_home_probability": 0.2578796561604584
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Washington Commanders",
+      "kickoff_utc": "2026-12-27T01:00:00.000Z",
+      "home_win_probability": 0.6647228393749303,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "quotes": [
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": -325,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.3076923076923077,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "away": {
+            "price": 260,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 3.6,
+            "updated": "2026-12-23T10:27:51Z"
+          },
+          "no_vig_home_probability": 0.7335423197492164
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": -333,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.3003003003003002,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "away": {
+            "price": 260,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 3.6,
+            "updated": "2026-12-23T10:28:28Z"
+          },
+          "no_vig_home_probability": 0.7346488540262287
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": -335,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.2985074626865671,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "away": {
+            "price": 250,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 3.5,
+            "updated": "2026-12-23T10:27:52Z"
+          },
+          "no_vig_home_probability": 0.7293934681181959
+        }
+      ]
+    }
+  ],
+  "strategies": {
+    "v2": {
+      "tickets": [
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_16_CIN_IND",
+              "team": "Indianapolis Colts",
+              "home_team": "Indianapolis Colts",
+              "away_team": "Cincinnati Bengals",
+              "kickoff_utc": "2026-12-26T21:30:00.000Z",
+              "probability": 0.3970833298593276,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+              "prediction_created_utc": "2026-12-23T10:28:27.304Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 3.75,
+              "price": 275,
+              "quote_updated": "2026-12-23T10:28:28Z",
+              "reference_books": [
+                "betrivers_ca_on",
+                "betmgm_ca_on"
+              ],
+              "reference_home_probability": 0.2572880423659435,
+              "edge": 0.48906248697247845,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-23T10:28:39.179Z"
+        },
+        {
+          "kind": "single",
+          "book": "BetMGM Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_16_HOU_PHI",
+              "team": "Philadelphia Eagles",
+              "home_team": "Philadelphia Eagles",
+              "away_team": "Houston Texans",
+              "kickoff_utc": "2026-12-25T01:15:00.000Z",
+              "probability": 0.334253509706747,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+              "prediction_created_utc": "2026-12-23T10:28:27.304Z",
+              "book": "BetMGM Ontario",
+              "book_key": "betmgm_ca_on",
+              "decimal": 3.8,
+              "price": 280,
+              "quote_updated": "2026-12-23T10:27:51Z",
+              "reference_books": [
+                "betano_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.25780084678689885,
+              "edge": 0.2701633368856384,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-23T10:28:39.179Z"
+        },
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_16_WAS_MIN",
+              "team": "Washington Commanders",
+              "home_team": "Minnesota Vikings",
+              "away_team": "Washington Commanders",
+              "kickoff_utc": "2026-12-27T01:00:00.000Z",
+              "probability": 0.33527716062506974,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+              "prediction_created_utc": "2026-12-23T10:28:27.304Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 3.6,
+              "price": 260,
+              "quote_updated": "2026-12-23T10:28:28Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.7314678939337061,
+              "edge": 0.206997778250251,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-23T10:28:39.179Z"
+        }
+      ],
+      "eligible_selections": 3
+    },
+    "market_anchor": {
+      "tickets": [],
+      "eligible_selections": 0
+    }
+  },
+  "real_money_stake": 0,
+  "warning": "Paper trial only; indicative Ontario quotes, no execution. Market anchor uses other books as reference, not true known probability. No wagers. Weekly stakes fixed to virtual $1,000.",
+  "sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de"
+}

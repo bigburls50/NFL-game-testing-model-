@@ -2,7 +2,7 @@
   "version": "phase10-pregame-price-proxy-v1",
   "summary": {
     "v2": {
-      "tickets": 9,
+      "tickets": 12,
       "benchmarked": 7,
       "positive_same_book": 1,
       "mean_same_book_price_edge": -0.016190840333513225,
@@ -235,6 +235,32 @@
           }
         }
       ]
+    },
+    "2026_16": {
+      "v2": [
+        {
+          "game_id": "2026_16_CIN_IND",
+          "team": "Indianapolis Colts",
+          "book_key": "betano_ca_on",
+          "kickoff_utc": "2026-12-26T21:30:00.000Z",
+          "benchmark": null
+        },
+        {
+          "game_id": "2026_16_HOU_PHI",
+          "team": "Philadelphia Eagles",
+          "book_key": "betmgm_ca_on",
+          "kickoff_utc": "2026-12-25T01:15:00.000Z",
+          "benchmark": null
+        },
+        {
+          "game_id": "2026_16_WAS_MIN",
+          "team": "Washington Commanders",
+          "book_key": "betano_ca_on",
+          "kickoff_utc": "2026-12-27T01:00:00.000Z",
+          "benchmark": null
+        }
+      ],
+      "market_anchor": []
     }
   },
   "real_money_stake": 0,

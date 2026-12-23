@@ -1,6 +1,540 @@
 {
-  "status": "unavailable",
-  "generated_at_utc": "2026-12-23T01:28:54.263Z",
-  "games": [],
-  "reason": "No upcoming schedule rows"
+  "status": "available",
+  "generated_at_utc": "2026-12-23T10:28:27.304Z",
+  "model": {
+    "version": "phase10-causal-logistic-v2",
+    "digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+    "training_games": 2486,
+    "history_games": 2985,
+    "training_cutoff_date": "2026-12-23",
+    "training_last_season": 2025,
+    "feature_names": [
+      "home_venue",
+      "elo_difference",
+      "point_rating_difference",
+      "recent_margin_difference",
+      "opponent_adjusted_margin_difference",
+      "rest_difference"
+    ],
+    "coefficients": [
+      0.11465424762062619,
+      0.07932824252082027,
+      0.4242325105263421,
+      0.7683665169025024,
+      0.3761182848307047,
+      0.1936598408701242,
+      0.12896068003058733
+    ],
+    "validation": {
+      "holdout_seasons": [
+        2025,
+        2026
+      ],
+      "holdout": {
+        "incumbent": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        },
+        "learned": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "market_on_available_subset": {
+          "n": 433,
+          "accuracy": 0.6651270207852193,
+          "brier": 0.21137946963554122,
+          "log_loss": 0.6098341641856275
+        },
+        "learned_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.628175519630485,
+          "brier": 0.2191100105631805,
+          "log_loss": 0.62745986873323
+        },
+        "incumbent_on_market_subset": {
+          "n": 433,
+          "accuracy": 0.6304849884526559,
+          "brier": 0.22494577308111005,
+          "log_loss": 0.6406517431625892
+        }
+      },
+      "promotion_gate": {
+        "passed": true,
+        "requirements": "Lower Brier and log loss in both splits, no more than 1pp accuracy loss in either split."
+      },
+      "history_last_date": "2026-11-16"
+    }
+  },
+  "source_provenance": {
+    "roster": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+      "digest": "sha256:fd9649d6a291c0537d20e2711c4869e018f9d211289b459b299d210963267c92"
+    },
+    "depth_chart": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
+      "digest": "sha256:29a98fe6501bb650361938d324aa4c368966da1bdc1939c60232ae98c8df5b8f",
+      "columns": [
+        "dt",
+        "team",
+        "player_name",
+        "espn_id",
+        "gsis_id",
+        "pos_grp_id",
+        "pos_grp",
+        "pos_id",
+        "pos_name",
+        "pos_abb",
+        "pos_slot",
+        "pos_rank"
+      ]
+    },
+    "injuries": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+      "digest": "sha256:0e8dde760efb633b50e49998a8bc0904425b441466f0e5fd484b1013f4603b46"
+    }
+  },
+  "errors": [],
+  "games": [
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "season": 2026,
+      "week": 16,
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "kickoff_utc": "2026-12-25T01:15:00.000Z",
+      "location": "Home",
+      "home_rest": "5",
+      "away_rest": "4",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "provisional",
+      "home_win_probability": 0.334253509706747,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "generated_at_utc": "2026-12-23T10:28:27.304Z",
+      "team_evidence": {
+        "PHI": {
+          "projected_qb_id": "00-0039398",
+          "projected_qb_name": "Joe Milton III",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 20
+        },
+        "HOU": {
+          "projected_qb_id": "00-0039163",
+          "projected_qb_name": "C.J. Stroud",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 19
+        }
+      },
+      "betting_status": "hold",
+      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "season": 2026,
+      "week": 16,
+      "home_team": "CHI",
+      "away_team": "GB",
+      "kickoff_utc": "2026-12-25T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "6",
+      "away_rest": "5",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "provisional",
+      "home_win_probability": 0.6281126721916814,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "generated_at_utc": "2026-12-23T10:28:27.304Z",
+      "team_evidence": {
+        "CHI": {
+          "projected_qb_id": "00-0039918",
+          "projected_qb_name": "Caleb Williams",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 11
+        },
+        "GB": {
+          "projected_qb_id": "00-0036264",
+          "projected_qb_name": "Jordan Love",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 10
+        }
+      },
+      "betting_status": "hold",
+      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "season": 2026,
+      "week": 16,
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "kickoff_utc": "2026-12-25T21:30:00.000Z",
+      "location": "Home",
+      "home_rest": "5",
+      "away_rest": "6",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "provisional",
+      "home_win_probability": 0.4180626988335202,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "generated_at_utc": "2026-12-23T10:28:27.304Z",
+      "team_evidence": {
+        "DEN": {
+          "projected_qb_id": "00-0039732",
+          "projected_qb_name": "Bo Nix",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 7
+        },
+        "BUF": {
+          "projected_qb_id": "00-0034857",
+          "projected_qb_name": "Josh Allen",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 6
+        }
+      },
+      "betting_status": "hold",
+      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "season": 2026,
+      "week": 16,
+      "home_team": "SEA",
+      "away_team": "LA",
+      "kickoff_utc": "2026-12-26T01:15:00.000Z",
+      "location": "Home",
+      "home_rest": "6",
+      "away_rest": "5",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "provisional",
+      "home_win_probability": 0.6559425367277809,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "generated_at_utc": "2026-12-23T10:28:27.304Z",
+      "team_evidence": {
+        "SEA": {
+          "projected_qb_id": "00-0034869",
+          "projected_qb_name": "Sam Darnold",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 10
+        },
+        "LA": {
+          "projected_qb_id": "00-0026498",
+          "projected_qb_name": "Matthew Stafford",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 7
+        }
+      },
+      "betting_status": "hold",
+      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "season": 2026,
+      "week": 16,
+      "home_team": "IND",
+      "away_team": "CIN",
+      "kickoff_utc": "2026-12-26T21:30:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "provisional",
+      "home_win_probability": 0.3970833298593276,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "generated_at_utc": "2026-12-23T10:28:27.304Z",
+      "team_evidence": {
+        "IND": {
+          "projected_qb_id": "00-0039164",
+          "projected_qb_name": "Anthony Richardson",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 7
+        },
+        "CIN": {
+          "projected_qb_id": "00-0036442",
+          "projected_qb_name": "Joe Burrow",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 10
+        }
+      },
+      "betting_status": "hold",
+      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "season": 2026,
+      "week": 16,
+      "home_team": "MIN",
+      "away_team": "WAS",
+      "kickoff_utc": "2026-12-27T01:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "provisional",
+      "home_win_probability": 0.6647228393749303,
+      "model_version": "phase10-causal-logistic-v2",
+      "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+      "generated_at_utc": "2026-12-23T10:28:27.304Z",
+      "team_evidence": {
+        "MIN": {
+          "projected_qb_id": "00-0029604",
+          "projected_qb_name": "Kirk Cousins",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 7
+        },
+        "WAS": {
+          "projected_qb_id": "00-0039910",
+          "projected_qb_name": "Jayden Daniels",
+          "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "injury_checked_at_utc": "2026-12-23T10:28:27.304Z",
+          "injury_updated_at_utc": "2026-12-23T07:01:27.000Z",
+          "injury_timestamp_basis": "dataset_last_modified",
+          "injury_rows": 12
+        }
+      },
+      "betting_status": "hold",
+      "warning": "Projected starters and recent injuries are not final confirmations. Not a verified betting recommendation."
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "season": 2026,
+      "week": 16,
+      "home_team": "ATL",
+      "away_team": "TB",
+      "kickoff_utc": "2026-12-27T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "ATL_recent_injury_feed_unavailable",
+        "TB_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "season": 2026,
+      "week": 16,
+      "home_team": "BAL",
+      "away_team": "CLE",
+      "kickoff_utc": "2026-12-27T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "BAL_recent_injury_feed_unavailable",
+        "CLE_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "season": 2026,
+      "week": 16,
+      "home_team": "MIA",
+      "away_team": "LAC",
+      "kickoff_utc": "2026-12-27T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "10",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "MIA_recent_injury_feed_unavailable",
+        "LAC_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "season": 2026,
+      "week": 16,
+      "home_team": "NO",
+      "away_team": "ARI",
+      "kickoff_utc": "2026-12-27T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "NO_recent_injury_feed_unavailable",
+        "ARI_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "season": 2026,
+      "week": 16,
+      "home_team": "NYJ",
+      "away_team": "NE",
+      "kickoff_utc": "2026-12-27T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "6",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "NYJ_recent_injury_feed_unavailable",
+        "NE_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "season": 2026,
+      "week": 16,
+      "home_team": "PIT",
+      "away_team": "CAR",
+      "kickoff_utc": "2026-12-27T18:00:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "PIT_recent_injury_feed_unavailable",
+        "CAR_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "season": 2026,
+      "week": 16,
+      "home_team": "LV",
+      "away_team": "TEN",
+      "kickoff_utc": "2026-12-27T21:05:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "LV_recent_injury_feed_unavailable",
+        "TEN_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "season": 2026,
+      "week": 16,
+      "home_team": "KC",
+      "away_team": "SF",
+      "kickoff_utc": "2026-12-27T21:25:00.000Z",
+      "location": "Home",
+      "home_rest": "6",
+      "away_rest": "10",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "KC_recent_injury_feed_unavailable",
+        "SF_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "season": 2026,
+      "week": 16,
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "kickoff_utc": "2026-12-28T01:20:00.000Z",
+      "location": "Home",
+      "home_rest": "7",
+      "away_rest": "7",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "DAL_recent_injury_feed_unavailable",
+        "JAX_recent_injury_feed_unavailable"
+      ]
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "season": 2026,
+      "week": 16,
+      "home_team": "DET",
+      "away_team": "NYG",
+      "kickoff_utc": "2026-12-29T01:15:00.000Z",
+      "location": "Home",
+      "home_rest": "8",
+      "away_rest": "8",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+      "schedule_source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "status": "abstain",
+      "reasons": [
+        "DET_recent_injury_feed_unavailable",
+        "NYG_recent_injury_feed_unavailable"
+      ]
+    }
+  ],
+  "warning": "Research-only versioned model. QB and injury inputs remain eligibility checks, not trained probability adjustments. Market prices are not model inputs. HOLD for real-money bets."
 }

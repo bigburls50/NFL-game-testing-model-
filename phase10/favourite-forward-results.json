@@ -220,13 +220,79 @@
       "v2": 0.5982531471951784,
       "market": 0.5747090558876432,
       "outcome": "home"
+    },
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "kickoff_utc": "2026-12-25T01:15:00.000Z",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "locked_at_utc": "2026-12-23T10:28:39.179Z",
+      "v2": 0.334253509706747,
+      "market": 0.2561368941126142,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "kickoff_utc": "2026-12-25T18:00:00.000Z",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "locked_at_utc": "2026-12-23T10:28:39.179Z",
+      "v2": 0.6281126721916814,
+      "market": 0.6142805761481509,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "home_team": "Denver Broncos",
+      "away_team": "Buffalo Bills",
+      "kickoff_utc": "2026-12-25T21:30:00.000Z",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "locked_at_utc": "2026-12-23T10:28:39.179Z",
+      "v2": 0.4180626988335202,
+      "market": 0.39159891111408585,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "home_team": "Seattle Seahawks",
+      "away_team": "Los Angeles Rams",
+      "kickoff_utc": "2026-12-26T01:15:00.000Z",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "locked_at_utc": "2026-12-23T10:28:39.179Z",
+      "v2": 0.6559425367277809,
+      "market": 0.6325016824072064,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "home_team": "Indianapolis Colts",
+      "away_team": "Cincinnati Bengals",
+      "kickoff_utc": "2026-12-26T21:30:00.000Z",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "locked_at_utc": "2026-12-23T10:28:39.179Z",
+      "v2": 0.3970833298593276,
+      "market": 0.25683568987827815,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Washington Commanders",
+      "kickoff_utc": "2026-12-27T01:00:00.000Z",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "locked_at_utc": "2026-12-23T10:28:39.179Z",
+      "v2": 0.6647228393749303,
+      "market": 0.7325282139645471,
+      "outcome": "pending"
     }
   ],
   "summary": {
-    "locked": 20,
+    "locked": 26,
     "scored": 20,
     "ties": 0,
-    "pending": 0,
+    "pending": 6,
     "metrics": {
       "market": {
         "n": 20,
@@ -252,7 +318,7 @@
       },
       {
         "label": "60–75%",
-        "locked": 5,
+        "locked": 11,
         "scored": 5,
         "favourite_win_rate": 0.4,
         "market_favourite_probability": 0.6732442201448972,

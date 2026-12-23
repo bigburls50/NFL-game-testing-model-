@@ -469,17 +469,118 @@
           "settled_at": "2026-12-18T05:38:20.161Z"
         }
       ]
+    },
+    "2026_16": {
+      "v2": [
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_16_CIN_IND",
+              "team": "Indianapolis Colts",
+              "home_team": "Indianapolis Colts",
+              "away_team": "Cincinnati Bengals",
+              "kickoff_utc": "2026-12-26T21:30:00.000Z",
+              "probability": 0.3970833298593276,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+              "prediction_created_utc": "2026-12-23T10:28:27.304Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 3.75,
+              "price": 275,
+              "quote_updated": "2026-12-23T10:28:28Z",
+              "reference_books": [
+                "betrivers_ca_on",
+                "betmgm_ca_on"
+              ],
+              "reference_home_probability": 0.2572880423659435,
+              "edge": 0.48906248697247845,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-23T10:28:39.179Z"
+        },
+        {
+          "kind": "single",
+          "book": "BetMGM Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_16_HOU_PHI",
+              "team": "Philadelphia Eagles",
+              "home_team": "Philadelphia Eagles",
+              "away_team": "Houston Texans",
+              "kickoff_utc": "2026-12-25T01:15:00.000Z",
+              "probability": 0.334253509706747,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+              "prediction_created_utc": "2026-12-23T10:28:27.304Z",
+              "book": "BetMGM Ontario",
+              "book_key": "betmgm_ca_on",
+              "decimal": 3.8,
+              "price": 280,
+              "quote_updated": "2026-12-23T10:27:51Z",
+              "reference_books": [
+                "betano_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.25780084678689885,
+              "edge": 0.2701633368856384,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-23T10:28:39.179Z"
+        },
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_16_WAS_MIN",
+              "team": "Washington Commanders",
+              "home_team": "Minnesota Vikings",
+              "away_team": "Washington Commanders",
+              "kickoff_utc": "2026-12-27T01:00:00.000Z",
+              "probability": 0.33527716062506974,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:90f4a120c2486a308573dfa2da442e056ef6875035d28990f5546def41288a04",
+              "prediction_created_utc": "2026-12-23T10:28:27.304Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 3.6,
+              "price": 260,
+              "quote_updated": "2026-12-23T10:28:28Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.7314678939337061,
+              "edge": 0.206997778250251,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-23T10:28:39.179Z"
+        }
+      ],
+      "market_anchor": []
     }
   },
   "summary": {
     "v2": {
       "settled": 9,
       "won": 2,
-      "pending": 0,
-      "openExposure": 0,
+      "pending": 3,
+      "openExposure": 30,
       "pnl": -15.5,
       "roi": -0.17222222222222222,
-      "tickets": 9,
+      "tickets": 12,
       "turnover": 90,
       "flat_unit_roi": -0.1722222222222222,
       "completed_week_drawdown": 0.03

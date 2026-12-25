@@ -230,7 +230,7 @@
       "locked_at_utc": "2026-12-23T10:28:39.179Z",
       "v2": 0.334253509706747,
       "market": 0.2561368941126142,
-      "outcome": "pending"
+      "outcome": "away"
     },
     {
       "game_id": "2026_16_GB_CHI",
@@ -290,21 +290,21 @@
   ],
   "summary": {
     "locked": 26,
-    "scored": 20,
+    "scored": 21,
     "ties": 0,
-    "pending": 6,
+    "pending": 5,
     "metrics": {
       "market": {
-        "n": 20,
-        "accuracy": 0.75,
-        "brier": 0.19141349857134263,
-        "log_loss": 0.5574125676749444
+        "n": 21,
+        "accuracy": 0.7619047619047619,
+        "brier": 0.18542267047392902,
+        "log_loss": 0.5449595053352732
       },
       "v2": {
-        "n": 20,
-        "accuracy": 0.6,
-        "brier": 0.20552614030188185,
-        "log_loss": 0.5907526799176475
+        "n": 21,
+        "accuracy": 0.6190476190476191,
+        "brier": 0.20105943879947213,
+        "log_loss": 0.5819952344982761
       }
     },
     "bands": [
@@ -319,10 +319,10 @@
       {
         "label": "60–75%",
         "locked": 11,
-        "scored": 5,
-        "favourite_win_rate": 0.4,
-        "market_favourite_probability": 0.6732442201448972,
-        "v2_favourite_probability": 0.5991111724795427
+        "scored": 6,
+        "favourite_win_rate": 0.5,
+        "market_favourite_probability": 0.6850140344353121,
+        "v2_favourite_probability": 0.6102170587818277
       },
       {
         "label": "75–100%",

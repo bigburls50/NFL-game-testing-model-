@@ -1,8 +1,7 @@
 {
   "selected_games": 78,
-  "scored_games": 65,
+  "scored_games": 66,
   "pending": [
-    "2026_16_HOU_PHI",
     "2026_16_GB_CHI",
     "2026_16_BUF_DEN",
     "2026_16_LA_SEA"
@@ -20,70 +19,70 @@
   ],
   "metrics": {
     "v2": {
-      "n": 65,
-      "accuracy": 0.5846153846153846,
-      "brier": 0.20844116610790941,
-      "log_loss": 0.5977567295986894
+      "n": 66,
+      "accuracy": 0.5909090909090909,
+      "brier": 0.20697577584493015,
+      "log_loss": 0.5948641477276616
     },
     "injury": {
-      "n": 65,
-      "accuracy": 0.5692307692307692,
-      "brier": 0.20995453682613718,
-      "log_loss": 0.6012564904237581
+      "n": 66,
+      "accuracy": 0.5757575757575758,
+      "brier": 0.2076817383082075,
+      "log_loss": 0.5964016088971413
     }
   },
   "player_impact_comparison": {
-    "scored_games": 51,
+    "scored_games": 52,
     "metrics": {
       "v2": {
-        "n": 51,
-        "accuracy": 0.5882352941176471,
-        "brier": 0.20691263765623383,
-        "log_loss": 0.5960978223865666
+        "n": 52,
+        "accuracy": 0.5961538461538461,
+        "brier": 0.20508211402344623,
+        "log_loss": 0.5924583705351105
       },
       "injury": {
-        "n": 51,
-        "accuracy": 0.5882352941176471,
-        "brier": 0.2096232161601078,
-        "log_loss": 0.6023861538013874
+        "n": 52,
+        "accuracy": 0.5961538461538461,
+        "brier": 0.20674488190015913,
+        "log_loss": 0.5962024644911118
       },
       "weighted": {
-        "n": 51,
-        "accuracy": 0.6078431372549019,
-        "brier": 0.20856559290275467,
-        "log_loss": 0.5999563367017052
+        "n": 52,
+        "accuracy": 0.6153846153846154,
+        "brier": 0.2057174462039349,
+        "log_loss": 0.5938459692347015
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 64,
-    "scored_games": 59,
+    "scored_games": 60,
     "metrics": {
       "v2": {
-        "n": 59,
-        "accuracy": 0.559322033898305,
-        "brier": 0.21496442956056122,
-        "log_loss": 0.6125614038080793
+        "n": 60,
+        "accuracy": 0.5666666666666667,
+        "brier": 0.21324377921373985,
+        "log_loss": 0.6091328191797921
       },
       "replacement": {
-        "n": 59,
-        "accuracy": 0.559322033898305,
-        "brier": 0.21573922742511784,
-        "log_loss": 0.6140393686826974
+        "n": 60,
+        "accuracy": 0.5666666666666667,
+        "brier": 0.21389971658316415,
+        "log_loss": 0.6103463452680024
       }
     },
     "changed_game_metrics": {
       "v2": {
-        "n": 8,
-        "accuracy": 0.625,
-        "brier": 0.22057641065752326,
-        "log_loss": 0.629054658595447
+        "n": 9,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.20848185489016272,
+        "log_loss": 0.604364843874936
       },
       "replacement": {
-        "n": 8,
-        "accuracy": 0.625,
-        "brier": 0.22377292525699244,
-        "log_loss": 0.6364342418465999
+        "n": 9,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.21061688655153746,
+        "log_loss": 0.609325766508199
       }
     }
   },
@@ -828,6 +827,16 @@
       "away_team": "NE",
       "home_score": 20,
       "away_score": 23
+    },
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "gameday": "2026-12-24",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "home_score": 13,
+      "away_score": 17
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

@@ -1,0 +1,72 @@
+{
+  "version": "phase10-pregame-price-proxy-v1",
+  "captured_at_utc": "2026-12-26T17:45:16.327Z",
+  "market_retrieved_at": "2026-12-26T17:45:16.306Z",
+  "market_source": "The Odds API",
+  "games": [
+    {
+      "slate": "2026_16",
+      "trial_sha256": "225f52019706a6d9b83c38c1e9dbd875ebbfd5c3d7dfdbc6725bcffc4d1b65de",
+      "game_id": "2026_16_CIN_IND",
+      "kickoff_utc": "2026-12-26T21:30:00.000Z",
+      "quotes": [
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": 390,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 4.9,
+            "updated": "2026-12-26T17:44:34Z"
+          },
+          "away": {
+            "price": -526,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.1901140684410647,
+            "updated": "2026-12-26T17:44:34Z"
+          },
+          "no_vig_home_probability": 0.19541736904538926
+        },
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": 380,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 4.8,
+            "updated": "2026-12-26T17:44:50Z"
+          },
+          "away": {
+            "price": -500,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.2,
+            "updated": "2026-12-26T17:44:50Z"
+          },
+          "no_vig_home_probability": 0.19999999999999998
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": 330,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 4.3,
+            "updated": "2026-12-26T17:44:41Z"
+          },
+          "away": {
+            "price": -455,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.2197802197802199,
+            "updated": "2026-12-26T17:44:41Z"
+          },
+          "no_vig_home_probability": 0.22098347601035237
+        }
+      ]
+    }
+  ],
+  "real_money_stake": 0,
+  "sha256": "4bf80820ce9d965f2123e21809ffd7ed6f53f550b88f027564d231ed9d8688b5"
+}

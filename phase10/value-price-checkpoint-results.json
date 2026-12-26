@@ -3,11 +3,11 @@
   "summary": {
     "v2": {
       "tickets": 12,
-      "benchmarked": 7,
+      "benchmarked": 8,
       "positive_same_book": 1,
-      "mean_same_book_price_edge": -0.016190840333513225,
-      "mean_fair_price_edge": 0.012262139825615383,
-      "mean_minutes_before_kickoff": 122.79773333333333
+      "mean_same_book_price_edge": -0.04350371998570163,
+      "mean_fair_price_edge": -0.01560262546266021,
+      "mean_minutes_before_kickoff": 135.53900208333332
     },
     "market_anchor": {
       "tickets": 4,
@@ -243,7 +243,16 @@
           "team": "Indianapolis Colts",
           "book_key": "betano_ca_on",
           "kickoff_utc": "2026-12-26T21:30:00.000Z",
-          "benchmark": null
+          "benchmark": {
+            "captured_at_utc": "2026-12-26T17:45:16.327Z",
+            "minutes_before_kickoff": 224.72788333333332,
+            "locked_decimal": 3.75,
+            "later_decimal": 4.9,
+            "same_book_price_edge": -0.23469387755102045,
+            "reference_fair_probability": 0.21049173800517618,
+            "fair_price_edge": -0.21065598248058937,
+            "checkpoint_sha256": "4bf80820ce9d965f2123e21809ffd7ed6f53f550b88f027564d231ed9d8688b5"
+          }
         },
         {
           "game_id": "2026_16_HOU_PHI",

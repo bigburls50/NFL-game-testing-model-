@@ -1,8 +1,7 @@
 {
   "selected_games": 80,
-  "scored_games": 68,
+  "scored_games": 69,
   "pending": [
-    "2026_16_LA_SEA",
     "2026_16_CIN_IND",
     "2026_16_WAS_MIN"
   ],
@@ -19,16 +18,16 @@
   ],
   "metrics": {
     "v2": {
-      "n": 68,
-      "accuracy": 0.6029411764705882,
-      "brier": 0.20549232074273188,
-      "log_loss": 0.592168559284161
+      "n": 69,
+      "accuracy": 0.6086956521739131,
+      "brier": 0.20422975867447946,
+      "log_loss": 0.5896977408934687
     },
     "injury": {
-      "n": 68,
-      "accuracy": 0.5882352941176471,
-      "brier": 0.2063545843021851,
-      "log_loss": 0.5940290685803166
+      "n": 69,
+      "accuracy": 0.5942028985507246,
+      "brier": 0.20512054156188797,
+      "log_loss": 0.5916219032950492
     }
   },
   "player_impact_comparison": {
@@ -56,19 +55,19 @@
   },
   "qb_replacement_comparison": {
     "eligible_games": 66,
-    "scored_games": 62,
+    "scored_games": 63,
     "metrics": {
       "v2": {
-        "n": 62,
-        "accuracy": 0.5806451612903226,
-        "brier": 0.2114145702833027,
-        "log_loss": 0.6057160876142712
+        "n": 63,
+        "accuracy": 0.5873015873015873,
+        "brier": 0.20993776024758862,
+        "log_loss": 0.6027949130541461
       },
       "replacement": {
-        "n": 62,
-        "accuracy": 0.5806451612903226,
-        "brier": 0.21193092356660795,
-        "log_loss": 0.6066489914166544
+        "n": 63,
+        "accuracy": 0.5873015873015873,
+        "brier": 0.21043209746217426,
+        "log_loss": 0.6036823636731884
       }
     },
     "changed_game_metrics": {
@@ -857,6 +856,16 @@
       "away_team": "BUF",
       "home_score": 20,
       "away_score": 24
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "gameday": "2026-12-25",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "SEA",
+      "away_team": "LA",
+      "home_score": 20,
+      "away_score": 13
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

@@ -263,7 +263,7 @@
       "locked_at_utc": "2026-12-23T10:28:39.179Z",
       "v2": 0.6559425367277809,
       "market": 0.6325016824072064,
-      "outcome": "pending"
+      "outcome": "home"
     },
     {
       "game_id": "2026_16_CIN_IND",
@@ -290,21 +290,21 @@
   ],
   "summary": {
     "locked": 26,
-    "scored": 23,
+    "scored": 24,
     "ties": 0,
-    "pending": 3,
+    "pending": 2,
     "metrics": {
       "market": {
-        "n": 23,
-        "accuracy": 0.782608695652174,
-        "brier": 0.1824350113510804,
-        "log_loss": 0.5403640883342083
+        "n": 24,
+        "accuracy": 0.7916666666666666,
+        "brier": 0.18046084477118263,
+        "log_loss": 0.5369352679224354
       },
       "v2": {
-        "n": 23,
-        "accuracy": 0.6521739130434783,
-        "brier": 0.19718803563170842,
-        "log_loss": 0.575144704598308
+        "n": 24,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.19390418156510866,
+        "log_loss": 0.5687504290036449
       }
     },
     "bands": [
@@ -319,10 +319,10 @@
       {
         "label": "60–75%",
         "locked": 11,
-        "scored": 8,
-        "favourite_win_rate": 0.625,
-        "market_favourite_probability": 0.6665957339557422,
-        "v2_favourite_probability": 0.608919040756141
+        "scored": 9,
+        "favourite_win_rate": 0.6666666666666666,
+        "market_favourite_probability": 0.662807506005905,
+        "v2_favourite_probability": 0.6141438736418787
       },
       {
         "label": "75–100%",

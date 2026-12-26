@@ -241,7 +241,7 @@
       "locked_at_utc": "2026-12-23T10:28:39.179Z",
       "v2": 0.6281126721916814,
       "market": 0.6142805761481509,
-      "outcome": "pending"
+      "outcome": "home"
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -252,7 +252,7 @@
       "locked_at_utc": "2026-12-23T10:28:39.179Z",
       "v2": 0.4180626988335202,
       "market": 0.39159891111408585,
-      "outcome": "pending"
+      "outcome": "away"
     },
     {
       "game_id": "2026_16_LA_SEA",
@@ -290,21 +290,21 @@
   ],
   "summary": {
     "locked": 26,
-    "scored": 21,
+    "scored": 23,
     "ties": 0,
-    "pending": 5,
+    "pending": 3,
     "metrics": {
       "market": {
-        "n": 21,
-        "accuracy": 0.7619047619047619,
-        "brier": 0.18542267047392902,
-        "log_loss": 0.5449595053352732
+        "n": 23,
+        "accuracy": 0.782608695652174,
+        "brier": 0.1824350113510804,
+        "log_loss": 0.5403640883342083
       },
       "v2": {
-        "n": 21,
-        "accuracy": 0.6190476190476191,
-        "brier": 0.20105943879947213,
-        "log_loss": 0.5819952344982761
+        "n": 23,
+        "accuracy": 0.6521739130434783,
+        "brier": 0.19718803563170842,
+        "log_loss": 0.575144704598308
       }
     },
     "bands": [
@@ -319,10 +319,10 @@
       {
         "label": "60–75%",
         "locked": 11,
-        "scored": 6,
-        "favourite_win_rate": 0.5,
-        "market_favourite_probability": 0.6850140344353121,
-        "v2_favourite_probability": 0.6102170587818277
+        "scored": 8,
+        "favourite_win_rate": 0.625,
+        "market_favourite_probability": 0.6665957339557422,
+        "v2_favourite_probability": 0.608919040756141
       },
       {
         "label": "75–100%",

@@ -1,10 +1,10 @@
 {
-  "selected_games": 78,
-  "scored_games": 66,
+  "selected_games": 80,
+  "scored_games": 68,
   "pending": [
-    "2026_16_GB_CHI",
-    "2026_16_BUF_DEN",
-    "2026_16_LA_SEA"
+    "2026_16_LA_SEA",
+    "2026_16_CIN_IND",
+    "2026_16_WAS_MIN"
   ],
   "excluded": [
     "2026_12_NE_LAC",
@@ -19,56 +19,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 66,
-      "accuracy": 0.5909090909090909,
-      "brier": 0.20697577584493015,
-      "log_loss": 0.5948641477276616
+      "n": 68,
+      "accuracy": 0.6029411764705882,
+      "brier": 0.20549232074273188,
+      "log_loss": 0.592168559284161
     },
     "injury": {
-      "n": 66,
-      "accuracy": 0.5757575757575758,
-      "brier": 0.2076817383082075,
-      "log_loss": 0.5964016088971413
+      "n": 68,
+      "accuracy": 0.5882352941176471,
+      "brier": 0.2063545843021851,
+      "log_loss": 0.5940290685803166
     }
   },
   "player_impact_comparison": {
-    "scored_games": 52,
+    "scored_games": 53,
     "metrics": {
       "v2": {
-        "n": 52,
-        "accuracy": 0.5961538461538461,
-        "brier": 0.20508211402344623,
-        "log_loss": 0.5924583705351105
+        "n": 53,
+        "accuracy": 0.6037735849056604,
+        "brier": 0.2045103084787768,
+        "log_loss": 0.5914948648081931
       },
       "injury": {
-        "n": 52,
-        "accuracy": 0.5961538461538461,
-        "brier": 0.20674488190015913,
-        "log_loss": 0.5962024644911118
+        "n": 53,
+        "accuracy": 0.6037735849056604,
+        "brier": 0.20628648755011544,
+        "log_loss": 0.5954649988315478
       },
       "weighted": {
-        "n": 52,
-        "accuracy": 0.6153846153846154,
-        "brier": 0.2057174462039349,
-        "log_loss": 0.5938459692347015
+        "n": 53,
+        "accuracy": 0.6226415094339622,
+        "brier": 0.20494581597748468,
+        "log_loss": 0.5924685915485943
       }
     }
   },
   "qb_replacement_comparison": {
-    "eligible_games": 64,
-    "scored_games": 60,
+    "eligible_games": 66,
+    "scored_games": 62,
     "metrics": {
       "v2": {
-        "n": 60,
-        "accuracy": 0.5666666666666667,
-        "brier": 0.21324377921373985,
-        "log_loss": 0.6091328191797921
+        "n": 62,
+        "accuracy": 0.5806451612903226,
+        "brier": 0.2114145702833027,
+        "log_loss": 0.6057160876142712
       },
       "replacement": {
-        "n": 60,
-        "accuracy": 0.5666666666666667,
-        "brier": 0.21389971658316415,
-        "log_loss": 0.6103463452680024
+        "n": 62,
+        "accuracy": 0.5806451612903226,
+        "brier": 0.21193092356660795,
+        "log_loss": 0.6066489914166544
       }
     },
     "changed_game_metrics": {
@@ -837,6 +837,26 @@
       "away_team": "HOU",
       "home_score": 13,
       "away_score": 17
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "gameday": "2026-12-25",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "CHI",
+      "away_team": "GB",
+      "home_score": 21,
+      "away_score": 19
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "gameday": "2026-12-25",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "home_score": 20,
+      "away_score": 24
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

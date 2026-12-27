@@ -274,7 +274,7 @@
       "locked_at_utc": "2026-12-23T10:28:39.179Z",
       "v2": 0.3970833298593276,
       "market": 0.25683568987827815,
-      "outcome": "pending"
+      "outcome": "away"
     },
     {
       "game_id": "2026_16_WAS_MIN",
@@ -285,26 +285,26 @@
       "locked_at_utc": "2026-12-23T10:28:39.179Z",
       "v2": 0.6647228393749303,
       "market": 0.7325282139645471,
-      "outcome": "pending"
+      "outcome": "away"
     }
   ],
   "summary": {
     "locked": 26,
-    "scored": 24,
+    "scored": 26,
     "ties": 0,
-    "pending": 2,
+    "pending": 0,
     "metrics": {
       "market": {
-        "n": 24,
-        "accuracy": 0.7916666666666666,
-        "brier": 0.18046084477118263,
-        "log_loss": 0.5369352679224354
+        "n": 26,
+        "accuracy": 0.7692307692307693,
+        "brier": 0.18975470885991244,
+        "log_loss": 0.5577702206019379
       },
       "v2": {
-        "n": 24,
-        "accuracy": 0.6666666666666666,
-        "brier": 0.19390418156510866,
-        "log_loss": 0.5687504290036449
+        "n": 26,
+        "accuracy": 0.6538461538461539,
+        "brier": 0.202047383907748,
+        "log_loss": 0.5864917047730378
       }
     },
     "bands": [
@@ -319,10 +319,10 @@
       {
         "label": "60–75%",
         "locked": 11,
-        "scored": 9,
-        "favourite_win_rate": 0.6666666666666666,
-        "market_favourite_probability": 0.662807506005905,
-        "v2_favourite_probability": 0.6141438736418787
+        "scored": 11,
+        "favourite_win_rate": 0.6363636363636364,
+        "market_favourite_probability": 0.676450916194492,
+        "v2_favourite_probability": 0.6177213065720465
       },
       {
         "label": "75–100%",

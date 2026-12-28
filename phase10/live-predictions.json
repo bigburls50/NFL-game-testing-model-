@@ -1,12 +1,12 @@
 {
   "status": "available",
-  "generated_at_utc": "2026-12-28T01:22:28.153Z",
+  "generated_at_utc": "2026-12-28T11:54:40.690Z",
   "model": {
     "version": "phase10-causal-logistic-v2",
-    "digest": "sha256:4b362722587c2f7eab19883b96dc8ba0b67ef941aab2a9db3f6fee073628765b",
+    "digest": "sha256:ccd581923aaa9886ece3f2dee778ed5d46f5bbd62022c3457e83dcce7f78be73",
     "training_games": 2486,
-    "history_games": 2991,
-    "training_cutoff_date": "2026-12-27",
+    "history_games": 3000,
+    "training_cutoff_date": "2026-12-28",
     "training_last_season": 2025,
     "feature_names": [
       "home_venue",
@@ -72,11 +72,11 @@
   "source_provenance": {
     "roster": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "digest": "sha256:8e03fb8e636bfc7d4a6cad50ee675e2c2f46d32047e5a06edae5ee26d0f9a3c1"
+      "digest": "sha256:e978b399a0f600b796e356ff8be4f40e544e081fac0cd696bc76f88675526d57"
     },
     "depth_chart": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "digest": "sha256:ad14bb4e919cfb9c1eb449e05c1797930b8701e8f80f439034d6197d769f532b",
+      "digest": "sha256:43f030041ea73b17669d77105189f1cbe2dfc4e7ca88184a1912e52c1ca99f98",
       "columns": [
         "dt",
         "team",
@@ -115,15 +115,15 @@
       "status": "provisional",
       "home_win_probability": 0.7400838010303127,
       "model_version": "phase10-causal-logistic-v2",
-      "model_digest": "sha256:4b362722587c2f7eab19883b96dc8ba0b67ef941aab2a9db3f6fee073628765b",
-      "generated_at_utc": "2026-12-28T01:22:28.153Z",
+      "model_digest": "sha256:ccd581923aaa9886ece3f2dee778ed5d46f5bbd62022c3457e83dcce7f78be73",
+      "generated_at_utc": "2026-12-28T11:54:40.690Z",
       "team_evidence": {
         "DET": {
           "projected_qb_id": "00-0033106",
           "projected_qb_name": "Jared Goff",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-28T01:22:28.153Z",
-          "injury_updated_at_utc": "2026-12-27T17:01:15.000Z",
+          "injury_checked_at_utc": "2026-12-28T11:54:40.690Z",
+          "injury_updated_at_utc": "2026-12-28T07:01:18.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 10
         },
@@ -131,8 +131,8 @@
           "projected_qb_id": "00-0039923",
           "projected_qb_name": "J.J. McCarthy",
           "injury_source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "injury_checked_at_utc": "2026-12-28T01:22:28.153Z",
-          "injury_updated_at_utc": "2026-12-27T17:01:15.000Z",
+          "injury_checked_at_utc": "2026-12-28T11:54:40.690Z",
+          "injury_updated_at_utc": "2026-12-28T07:01:18.000Z",
           "injury_timestamp_basis": "dataset_last_modified",
           "injury_rows": 8
         }

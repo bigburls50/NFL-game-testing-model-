@@ -1,8 +1,7 @@
 {
   "selected_games": 90,
-  "scored_games": 78,
+  "scored_games": 79,
   "pending": [
-    "2026_16_JAX_DAL",
     "2026_16_NYG_DET"
   ],
   "excluded": [
@@ -19,56 +18,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 78,
-      "accuracy": 0.6025641025641025,
-      "brier": 0.21200267788828234,
-      "log_loss": 0.6068625557178883
+      "n": 79,
+      "accuracy": 0.6075949367088608,
+      "brier": 0.2103334389178065,
+      "log_loss": 0.603393249400262
     },
     "injury": {
-      "n": 78,
-      "accuracy": 0.5897435897435898,
-      "brier": 0.21098960207409925,
-      "log_loss": 0.6049183094706833
+      "n": 79,
+      "accuracy": 0.5949367088607594,
+      "brier": 0.20935310893063347,
+      "log_loss": 0.60152255225146
     }
   },
   "player_impact_comparison": {
-    "scored_games": 59,
+    "scored_games": 60,
     "metrics": {
       "v2": {
-        "n": 59,
-        "accuracy": 0.6271186440677966,
-        "brier": 0.20828501101805016,
-        "log_loss": 0.6003260352025176
+        "n": 60,
+        "accuracy": 0.6333333333333333,
+        "brier": 0.2061491408214275,
+        "log_loss": 0.5958670572262323
       },
       "injury": {
-        "n": 59,
-        "accuracy": 0.6101694915254238,
-        "brier": 0.21009168691723495,
-        "log_loss": 0.6043450679863528
+        "n": 60,
+        "accuracy": 0.6166666666666667,
+        "brier": 0.2079519361976194,
+        "log_loss": 0.5998835416724476
       },
       "weighted": {
-        "n": 59,
-        "accuracy": 0.6440677966101694,
-        "brier": 0.20890175430322036,
-        "log_loss": 0.6018092842239822
+        "n": 60,
+        "accuracy": 0.65,
+        "brier": 0.20677493365054317,
+        "log_loss": 0.5973731024302524
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 74,
-    "scored_games": 71,
+    "scored_games": 72,
     "metrics": {
       "v2": {
-        "n": 71,
-        "accuracy": 0.5915492957746479,
-        "brier": 0.21684613706808595,
-        "log_loss": 0.6180325765632633
+        "n": 72,
+        "accuracy": 0.5972222222222222,
+        "brier": 0.21494734070909435,
+        "log_loss": 0.6140708373974596
       },
       "replacement": {
-        "n": 71,
-        "accuracy": 0.5915492957746479,
-        "brier": 0.21733851436361512,
-        "log_loss": 0.6189437353012105
+        "n": 72,
+        "accuracy": 0.5972222222222222,
+        "brier": 0.2154616076023888,
+        "log_loss": 0.6150398472376231
       }
     },
     "changed_game_metrics": {
@@ -967,6 +966,16 @@
       "away_team": "SF",
       "home_score": 20,
       "away_score": 9
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "gameday": "2026-12-27",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "home_score": 24,
+      "away_score": 30
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",

@@ -286,13 +286,46 @@
       "v2": 0.6647228393749303,
       "market": 0.7325282139645471,
       "outcome": "away"
+    },
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "home_team": "Cincinnati Bengals",
+      "away_team": "Baltimore Ravens",
+      "kickoff_utc": "2027-01-01T01:15:00.000Z",
+      "trial_sha256": "861f3c64d4812e42f29b668aef936474b2e45923553939940a90dcb41e9a05b9",
+      "locked_at_utc": "2026-12-30T17:09:32.110Z",
+      "v2": 0.6971742341229362,
+      "market": 0.8255013210040847,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_17_WAS_JAX",
+      "home_team": "Jacksonville Jaguars",
+      "away_team": "Washington Commanders",
+      "kickoff_utc": "2027-01-02T21:30:00.000Z",
+      "trial_sha256": "861f3c64d4812e42f29b668aef936474b2e45923553939940a90dcb41e9a05b9",
+      "locked_at_utc": "2026-12-30T17:09:32.110Z",
+      "v2": 0.7437480156435308,
+      "market": 0.7159521916299263,
+      "outcome": "pending"
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "Kansas City Chiefs",
+      "kickoff_utc": "2027-01-03T01:00:00.000Z",
+      "trial_sha256": "861f3c64d4812e42f29b668aef936474b2e45923553939940a90dcb41e9a05b9",
+      "locked_at_utc": "2026-12-30T17:09:32.110Z",
+      "v2": 0.2744442719764289,
+      "market": 0.240065581371974,
+      "outcome": "pending"
     }
   ],
   "summary": {
-    "locked": 26,
+    "locked": 29,
     "scored": 26,
     "ties": 0,
-    "pending": 0,
+    "pending": 3,
     "metrics": {
       "market": {
         "n": 26,
@@ -318,7 +351,7 @@
       },
       {
         "label": "60–75%",
-        "locked": 11,
+        "locked": 12,
         "scored": 11,
         "favourite_win_rate": 0.6363636363636364,
         "market_favourite_probability": 0.676450916194492,
@@ -326,7 +359,7 @@
       },
       {
         "label": "75–100%",
-        "locked": 8,
+        "locked": 10,
         "scored": 8,
         "favourite_win_rate": 0.875,
         "market_favourite_probability": 0.836330687829738,

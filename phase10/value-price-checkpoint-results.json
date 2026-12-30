@@ -2,7 +2,7 @@
   "version": "phase10-pregame-price-proxy-v1",
   "summary": {
     "v2": {
-      "tickets": 12,
+      "tickets": 14,
       "benchmarked": 9,
       "positive_same_book": 1,
       "mean_same_book_price_edge": -0.04019204333584436,
@@ -10,7 +10,7 @@
       "mean_minutes_before_kickoff": 139.91460370370368
     },
     "market_anchor": {
-      "tickets": 4,
+      "tickets": 5,
       "benchmarked": 4,
       "positive_same_book": 2,
       "mean_same_book_price_edge": 0.0787899700943179,
@@ -279,6 +279,33 @@
         }
       ],
       "market_anchor": []
+    },
+    "2026_17": {
+      "v2": [
+        {
+          "game_id": "2026_17_BAL_CIN",
+          "team": "Baltimore Ravens",
+          "book_key": "betano_ca_on",
+          "kickoff_utc": "2027-01-01T01:15:00.000Z",
+          "benchmark": null
+        },
+        {
+          "game_id": "2026_17_KC_LAC",
+          "team": "Los Angeles Chargers",
+          "book_key": "betano_ca_on",
+          "kickoff_utc": "2027-01-03T01:00:00.000Z",
+          "benchmark": null
+        }
+      ],
+      "market_anchor": [
+        {
+          "game_id": "2026_17_BAL_CIN",
+          "team": "Baltimore Ravens",
+          "book_key": "betano_ca_on",
+          "kickoff_utc": "2027-01-01T01:15:00.000Z",
+          "benchmark": null
+        }
+      ]
     }
   },
   "real_money_stake": 0,

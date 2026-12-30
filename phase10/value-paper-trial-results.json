@@ -576,17 +576,119 @@
         }
       ],
       "market_anchor": []
+    },
+    "2026_17": {
+      "v2": [
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_17_BAL_CIN",
+              "team": "Baltimore Ravens",
+              "home_team": "Cincinnati Bengals",
+              "away_team": "Baltimore Ravens",
+              "kickoff_utc": "2027-01-01T01:15:00.000Z",
+              "probability": 0.3028257658770638,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:e591774ac1b27685c1e16e2e730aa6078fdb1ec36e401a2bcab29c1000b37418",
+              "prediction_created_utc": "2026-12-30T17:09:22.630Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 5.8,
+              "price": 480,
+              "quote_updated": "2026-12-30T17:08:45Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.8203879195106475,
+              "edge": 0.7563894420869699,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-30T17:09:32.110Z"
+        },
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 10,
+          "legs": [
+            {
+              "gameId": "2026_17_KC_LAC",
+              "team": "Los Angeles Chargers",
+              "home_team": "Los Angeles Chargers",
+              "away_team": "Kansas City Chiefs",
+              "kickoff_utc": "2027-01-03T01:00:00.000Z",
+              "probability": 0.2744442719764289,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:e591774ac1b27685c1e16e2e730aa6078fdb1ec36e401a2bcab29c1000b37418",
+              "prediction_created_utc": "2026-12-30T17:09:22.630Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 4.15,
+              "price": 315,
+              "quote_updated": "2026-12-30T17:08:45Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.24508424556466835,
+              "edge": 0.13894372870217997,
+              "stake": 10
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-30T17:09:32.110Z"
+        }
+      ],
+      "market_anchor": [
+        {
+          "kind": "single",
+          "book": "Betano Ontario",
+          "stake": 2.17,
+          "legs": [
+            {
+              "gameId": "2026_17_BAL_CIN",
+              "team": "Baltimore Ravens",
+              "home_team": "Cincinnati Bengals",
+              "away_team": "Baltimore Ravens",
+              "kickoff_utc": "2027-01-01T01:15:00.000Z",
+              "probability": 0.1796120804893525,
+              "model_version": "phase10-causal-logistic-v2",
+              "model_digest": "sha256:e591774ac1b27685c1e16e2e730aa6078fdb1ec36e401a2bcab29c1000b37418",
+              "prediction_created_utc": "2026-12-30T17:09:22.630Z",
+              "book": "Betano Ontario",
+              "book_key": "betano_ca_on",
+              "decimal": 5.8,
+              "price": 480,
+              "quote_updated": "2026-12-30T17:08:45Z",
+              "reference_books": [
+                "betmgm_ca_on",
+                "betrivers_ca_on"
+              ],
+              "reference_home_probability": 0.8203879195106475,
+              "edge": 0.04175006683824445,
+              "stake": 2.17
+            }
+          ],
+          "status": "pending",
+          "recorded_at": "2026-12-30T17:09:32.110Z"
+        }
+      ]
     }
   },
   "summary": {
     "v2": {
       "settled": 12,
       "won": 3,
-      "pending": 0,
-      "openExposure": 0,
+      "pending": 2,
+      "openExposure": 20,
       "pnl": -9.5,
       "roi": -0.07916666666666666,
-      "tickets": 12,
+      "tickets": 14,
       "turnover": 120,
       "flat_unit_roi": -0.07916666666666665,
       "completed_week_drawdown": 0.03
@@ -594,11 +696,11 @@
     "market_anchor": {
       "settled": 4,
       "won": 0,
-      "pending": 0,
-      "openExposure": 0,
+      "pending": 1,
+      "openExposure": 2.17,
       "pnl": -8.58,
       "roi": -1,
-      "tickets": 4,
+      "tickets": 5,
       "turnover": 8.58,
       "flat_unit_roi": -1,
       "completed_week_drawdown": 0.008579999999999928

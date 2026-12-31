@@ -1,0 +1,72 @@
+{
+  "version": "phase10-pregame-price-proxy-v1",
+  "captured_at_utc": "2026-12-31T23:44:31.221Z",
+  "market_retrieved_at": "2026-12-31T23:44:31.199Z",
+  "market_source": "The Odds API",
+  "games": [
+    {
+      "slate": "2026_17",
+      "trial_sha256": "861f3c64d4812e42f29b668aef936474b2e45923553939940a90dcb41e9a05b9",
+      "game_id": "2026_17_BAL_CIN",
+      "kickoff_utc": "2027-01-01T01:15:00.000Z",
+      "quotes": [
+        {
+          "book_key": "betmgm_ca_on",
+          "home": {
+            "price": -600,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 1.1666666666666667,
+            "updated": "2026-12-31T23:43:41Z"
+          },
+          "away": {
+            "price": 450,
+            "book": "BetMGM Ontario",
+            "bookKey": "betmgm_ca_on",
+            "decimal": 5.5,
+            "updated": "2026-12-31T23:43:41Z"
+          },
+          "no_vig_home_probability": 0.8250000000000001
+        },
+        {
+          "book_key": "betrivers_ca_on",
+          "home": {
+            "price": -625,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 1.16,
+            "updated": "2026-12-31T23:44:03Z"
+          },
+          "away": {
+            "price": 440,
+            "book": "BetRivers Ontario",
+            "bookKey": "betrivers_ca_on",
+            "decimal": 5.4,
+            "updated": "2026-12-31T23:44:03Z"
+          },
+          "no_vig_home_probability": 0.823170731707317
+        },
+        {
+          "book_key": "betano_ca_on",
+          "home": {
+            "price": -667,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 1.1499250374812593,
+            "updated": "2026-12-31T23:44:28Z"
+          },
+          "away": {
+            "price": 480,
+            "book": "Betano Ontario",
+            "bookKey": "betano_ca_on",
+            "decimal": 5.8,
+            "updated": "2026-12-31T23:44:28Z"
+          },
+          "no_vig_home_probability": 0.8345413754422298
+        }
+      ]
+    }
+  ],
+  "real_money_stake": 0,
+  "sha256": "db6984108367896201d09e3ca9832b3bb369955f1baff530081272df7fb0b93c"
+}

@@ -3,19 +3,19 @@
   "summary": {
     "v2": {
       "tickets": 14,
-      "benchmarked": 9,
+      "benchmarked": 10,
       "positive_same_book": 1,
-      "mean_same_book_price_edge": -0.04019204333584436,
-      "mean_fair_price_edge": -0.016898125634621786,
-      "mean_minutes_before_kickoff": 139.91460370370368
+      "mean_same_book_price_edge": -0.03617283900225993,
+      "mean_fair_price_edge": -0.013177825266281562,
+      "mean_minutes_before_kickoff": 134.97110833333332
     },
     "market_anchor": {
       "tickets": 5,
-      "benchmarked": 4,
+      "benchmarked": 5,
       "positive_same_book": 2,
-      "mean_same_book_price_edge": 0.0787899700943179,
-      "mean_fair_price_edge": 0.11918361379334841,
-      "mean_minutes_before_kickoff": 131.6401875
+      "mean_same_book_price_edge": 0.06303197607545433,
+      "mean_fair_price_edge": 0.09940786664443482,
+      "mean_minutes_before_kickoff": 123.40808
     }
   },
   "slates": {
@@ -287,7 +287,16 @@
           "team": "Baltimore Ravens",
           "book_key": "betano_ca_on",
           "kickoff_utc": "2027-01-01T01:15:00.000Z",
-          "benchmark": null
+          "benchmark": {
+            "captured_at_utc": "2026-12-31T23:44:31.221Z",
+            "minutes_before_kickoff": 90.47965,
+            "locked_decimal": 5.8,
+            "later_decimal": 5.8,
+            "same_book_price_edge": 0,
+            "reference_fair_probability": 0.17591463414634145,
+            "fair_price_edge": 0.02030487804878045,
+            "checkpoint_sha256": "db6984108367896201d09e3ca9832b3bb369955f1baff530081272df7fb0b93c"
+          }
         },
         {
           "game_id": "2026_17_KC_LAC",
@@ -303,7 +312,16 @@
           "team": "Baltimore Ravens",
           "book_key": "betano_ca_on",
           "kickoff_utc": "2027-01-01T01:15:00.000Z",
-          "benchmark": null
+          "benchmark": {
+            "captured_at_utc": "2026-12-31T23:44:31.221Z",
+            "minutes_before_kickoff": 90.47965,
+            "locked_decimal": 5.8,
+            "later_decimal": 5.8,
+            "same_book_price_edge": 0,
+            "reference_fair_probability": 0.17591463414634145,
+            "fair_price_edge": 0.02030487804878045,
+            "checkpoint_sha256": "db6984108367896201d09e3ca9832b3bb369955f1baff530081272df7fb0b93c"
+          }
         }
       ]
     }

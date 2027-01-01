@@ -608,8 +608,10 @@
               "stake": 10
             }
           ],
-          "status": "pending",
-          "recorded_at": "2026-12-30T17:09:32.110Z"
+          "status": "lost",
+          "recorded_at": "2026-12-30T17:09:32.110Z",
+          "pnl": -10,
+          "settled_at": "2027-01-01T07:16:47.780Z"
         },
         {
           "kind": "single",
@@ -674,36 +676,38 @@
               "stake": 2.17
             }
           ],
-          "status": "pending",
-          "recorded_at": "2026-12-30T17:09:32.110Z"
+          "status": "lost",
+          "recorded_at": "2026-12-30T17:09:32.110Z",
+          "pnl": -2.17,
+          "settled_at": "2027-01-01T07:16:47.780Z"
         }
       ]
     }
   },
   "summary": {
     "v2": {
-      "settled": 12,
+      "settled": 13,
       "won": 3,
-      "pending": 2,
-      "openExposure": 20,
-      "pnl": -9.5,
-      "roi": -0.07916666666666666,
+      "pending": 1,
+      "openExposure": 10,
+      "pnl": -19.5,
+      "roi": -0.15,
       "tickets": 14,
-      "turnover": 120,
-      "flat_unit_roi": -0.07916666666666665,
+      "turnover": 130,
+      "flat_unit_roi": -0.14999999999999997,
       "completed_week_drawdown": 0.03
     },
     "market_anchor": {
-      "settled": 4,
+      "settled": 5,
       "won": 0,
-      "pending": 1,
-      "openExposure": 2.17,
-      "pnl": -8.58,
+      "pending": 0,
+      "openExposure": 0,
+      "pnl": -10.75,
       "roi": -1,
       "tickets": 5,
-      "turnover": 8.58,
+      "turnover": 10.75,
       "flat_unit_roi": -1,
-      "completed_week_drawdown": 0.008579999999999928
+      "completed_week_drawdown": 0.010749999999999886
     }
   },
   "real_money_stake": 0,

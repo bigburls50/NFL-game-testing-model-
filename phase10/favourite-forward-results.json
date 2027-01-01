@@ -296,7 +296,7 @@
       "locked_at_utc": "2026-12-30T17:09:32.110Z",
       "v2": 0.6971742341229362,
       "market": 0.8255013210040847,
-      "outcome": "pending"
+      "outcome": "home"
     },
     {
       "game_id": "2026_17_WAS_JAX",
@@ -323,21 +323,21 @@
   ],
   "summary": {
     "locked": 29,
-    "scored": 26,
+    "scored": 27,
     "ties": 0,
-    "pending": 3,
+    "pending": 2,
     "metrics": {
       "market": {
-        "n": 26,
-        "accuracy": 0.7692307692307693,
-        "brier": 0.18975470885991244,
-        "log_loss": 0.5577702206019379
+        "n": 27,
+        "accuracy": 0.7777777777777778,
+        "brier": 0.1838545266418164,
+        "log_loss": 0.5442144500380146
       },
       "v2": {
-        "n": 26,
-        "accuracy": 0.6538461538461539,
-        "brier": 0.202047383907748,
-        "log_loss": 0.5864917047730378
+        "n": 27,
+        "accuracy": 0.6666666666666666,
+        "brier": 0.19796057133631403,
+        "log_loss": 0.5781297869014386
       }
     },
     "bands": [
@@ -360,10 +360,10 @@
       {
         "label": "75–100%",
         "locked": 10,
-        "scored": 8,
-        "favourite_win_rate": 0.875,
-        "market_favourite_probability": 0.836330687829738,
-        "v2_favourite_probability": 0.7742955245519656
+        "scored": 9,
+        "favourite_win_rate": 0.8888888888888888,
+        "market_favourite_probability": 0.8351274248491098,
+        "v2_favourite_probability": 0.7657264922820735
       }
     ]
   },

@@ -1,9 +1,7 @@
 {
   "selected_games": 91,
-  "scored_games": 80,
-  "pending": [
-    "2026_17_BAL_CIN"
-  ],
+  "scored_games": 81,
+  "pending": [],
   "excluded": [
     "2026_12_NE_LAC",
     "2026_12_SEA_SF",
@@ -18,56 +16,56 @@
   ],
   "metrics": {
     "v2": {
-      "n": 80,
-      "accuracy": 0.6125,
-      "brier": 0.20854872631241955,
-      "log_loss": 0.5996132319647594
+      "n": 81,
+      "accuracy": 0.6172839506172839,
+      "brier": 0.20710619196879745,
+      "log_loss": 0.5966639318446988
     },
     "injury": {
-      "n": 80,
-      "accuracy": 0.6,
-      "brier": 0.20760189321325845,
-      "log_loss": 0.597820912610049
+      "n": 81,
+      "accuracy": 0.6049382716049383,
+      "brier": 0.20619266268551167,
+      "log_loss": 0.5949447928462236
     }
   },
   "player_impact_comparison": {
-    "scored_games": 61,
+    "scored_games": 62,
     "metrics": {
       "v2": {
-        "n": 61,
-        "accuracy": 0.639344262295082,
-        "brier": 0.20387712917659837,
-        "log_loss": 0.5910330375103933
+        "n": 62,
+        "accuracy": 0.6451612903225806,
+        "brier": 0.20206787619760533,
+        "log_loss": 0.5873183098447395
       },
       "injury": {
-        "n": 61,
-        "accuracy": 0.6229508196721312,
-        "brier": 0.20567822989176715,
-        "log_loss": 0.5950558013325482
+        "n": 62,
+        "accuracy": 0.6290322580645161,
+        "brier": 0.2038681652236059,
+        "log_loss": 0.5913428885971875
       },
       "weighted": {
-        "n": 61,
-        "accuracy": 0.6557377049180327,
-        "brier": 0.20425213772595135,
-        "log_loss": 0.5918640461416653
+        "n": 62,
+        "accuracy": 0.6612903225806451,
+        "brier": 0.20238724434134633,
+        "log_loss": 0.5880178983854433
       }
     }
   },
   "qb_replacement_comparison": {
     "eligible_games": 75,
-    "scored_games": 73,
+    "scored_games": 74,
     "metrics": {
       "v2": {
-        "n": 73,
-        "accuracy": 0.6027397260273972,
-        "brier": 0.21292828714440606,
-        "log_loss": 0.6097820842079061
+        "n": 74,
+        "accuracy": 0.6081081081081081,
+        "brier": 0.21129011359487396,
+        "log_loss": 0.606416379316446
       },
       "replacement": {
-        "n": 73,
-        "accuracy": 0.6027397260273972,
-        "brier": 0.21340139497275531,
-        "log_loss": 0.6106486052713992
+        "n": 74,
+        "accuracy": 0.6081081081081081,
+        "brier": 0.21168173628760018,
+        "log_loss": 0.6070917686047318
       }
     },
     "changed_game_metrics": {
@@ -986,6 +984,16 @@
       "away_team": "NYG",
       "home_score": 17,
       "away_score": 10
+    },
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "gameday": "2026-12-31",
+      "game_type": "REG",
+      "season": 2026,
+      "home_team": "CIN",
+      "away_team": "BAL",
+      "home_score": 37,
+      "away_score": 30
     }
   ],
   "source": "Cloudflare /api/results (ESPN final scoreboard)",
